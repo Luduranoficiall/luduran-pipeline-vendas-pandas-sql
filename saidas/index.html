@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pipeline de Vendas com pandas e SQL | Luduranoficiall</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+         background: #0b0e14; color: #e8ecf3; line-height: 1.55; }
+  main { max-width: 1080px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.9rem; margin: 0 0 8px; }
+  h2 { font-size: 1.2rem; margin: 40px 0 14px; color: #f0c35c; }
+  p { color: #b9c2d4; max-width: 72ch; }
+  .aviso { border: 1px solid #f0c35c; border-radius: 10px; padding: 12px 16px;
+            background: #1a1608; color: #f3d998; }
+  .cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+              gap: 12px; margin-top: 24px; }
+  .cartao { background: #141926; border: 1px solid #242d42; border-radius: 12px; padding: 16px; }
+  .cartao small { display: block; color: #93a0b8; margin-bottom: 6px; }
+  .cartao strong { font-size: 1.35rem; }
+  .barra { display: grid; grid-template-columns: 170px 1fr 140px; gap: 12px;
+            align-items: center; margin: 7px 0; font-size: .92rem; }
+  .trilho { background: #1c2334; border-radius: 6px; height: 16px; overflow: hidden; }
+  .preenchimento { display: block; height: 100%; background: linear-gradient(90deg, #b98a1e, #f0c35c); }
+  .valor { text-align: right; color: #cfd7e6; }
+  table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #242d42; }
+  th { color: #93a0b8; font-weight: 600; }
+  .rolagem { overflow-x: auto; }
+  .botao { display: inline-block; margin-top: 20px; background: #1faa55; color: #ffffff;
+            text-decoration: none; font-weight: 700; padding: 14px 22px; border-radius: 10px; }
+  footer { margin-top: 48px; color: #7f8ba3; font-size: .9rem; }
+  @media (max-width: 640px) { .barra { grid-template-columns: 110px 1fr 105px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Pipeline de Vendas com pandas e SQL</h1>
+  <p>Eu construí esta pipeline para mostrar, com código aberto e número conferido, como eu
+  transformo exportação suja de vendas em base analítica confiável: limpeza com pandas, modelo
+  relacional em SQLite com SQL de verdade, indicadores de negócio e conferência cruzada entre
+  os dois caminhos antes de qualquer número virar dashboard.</p>
+  <p class="aviso"><strong>Demonstração com dados 100% fictícios.</strong> Clientes, vendedores,
+  produtos e todos os valores de venda desta página foram gerados por código, com semente fixa.
+  Nenhum número aqui é faturamento real de empresa alguma. Período fictício: 2025-01 a 2026-11.</p>
+
+  <div class="cartoes"><div class="cartao"><small>Receita líquida fictícia</small><strong>R$ 16.614.959,55</strong></div><div class="cartao"><small>Pedidos concluídos</small><strong>1.644</strong></div><div class="cartao"><small>Ticket médio</small><strong>R$ 10.106,42</strong></div><div class="cartao"><small>Margem bruta</small><strong>31,08%</strong></div><div class="cartao"><small>Clientes ativos</small><strong>459</strong></div><div class="cartao"><small>Recorrência</small><strong>75,82%</strong></div><div class="cartao"><small>Cancelamento</small><strong>5,28%</strong></div><div class="cartao"><small>Devolução</small><strong>3,58%</strong></div></div>
+
+  <h2>Receita líquida fictícia por mês</h2>
+  <div class="barra"><span class="rotulo">2025-01</span><span class="trilho"><span class="preenchimento" style="width:41.2%"></span></span><span class="valor">R$ 452.080,99</span></div>
+<div class="barra"><span class="rotulo">2025-02</span><span class="trilho"><span class="preenchimento" style="width:37.4%"></span></span><span class="valor">R$ 409.749,98</span></div>
+<div class="barra"><span class="rotulo">2025-03</span><span class="trilho"><span class="preenchimento" style="width:62.0%"></span></span><span class="valor">R$ 679.373,17</span></div>
+<div class="barra"><span class="rotulo">2025-04</span><span class="trilho"><span class="preenchimento" style="width:26.9%"></span></span><span class="valor">R$ 294.644,11</span></div>
+<div class="barra"><span class="rotulo">2025-05</span><span class="trilho"><span class="preenchimento" style="width:64.9%"></span></span><span class="valor">R$ 711.646,09</span></div>
+<div class="barra"><span class="rotulo">2025-06</span><span class="trilho"><span class="preenchimento" style="width:40.2%"></span></span><span class="valor">R$ 441.191,49</span></div>
+<div class="barra"><span class="rotulo">2025-07</span><span class="trilho"><span class="preenchimento" style="width:49.1%"></span></span><span class="valor">R$ 537.813,71</span></div>
+<div class="barra"><span class="rotulo">2025-08</span><span class="trilho"><span class="preenchimento" style="width:60.7%"></span></span><span class="valor">R$ 665.596,80</span></div>
+<div class="barra"><span class="rotulo">2025-09</span><span class="trilho"><span class="preenchimento" style="width:80.8%"></span></span><span class="valor">R$ 886.253,82</span></div>
+<div class="barra"><span class="rotulo">2025-10</span><span class="trilho"><span class="preenchimento" style="width:63.7%"></span></span><span class="valor">R$ 697.901,95</span></div>
+<div class="barra"><span class="rotulo">2025-11</span><span class="trilho"><span class="preenchimento" style="width:80.4%"></span></span><span class="valor">R$ 880.938,79</span></div>
+<div class="barra"><span class="rotulo">2025-12</span><span class="trilho"><span class="preenchimento" style="width:77.3%"></span></span><span class="valor">R$ 847.671,89</span></div>
+<div class="barra"><span class="rotulo">2026-01</span><span class="trilho"><span class="preenchimento" style="width:51.8%"></span></span><span class="valor">R$ 567.804,67</span></div>
+<div class="barra"><span class="rotulo">2026-02</span><span class="trilho"><span class="preenchimento" style="width:62.0%"></span></span><span class="valor">R$ 679.942,50</span></div>
+<div class="barra"><span class="rotulo">2026-03</span><span class="trilho"><span class="preenchimento" style="width:62.4%"></span></span><span class="valor">R$ 684.553,12</span></div>
+<div class="barra"><span class="rotulo">2026-04</span><span class="trilho"><span class="preenchimento" style="width:83.0%"></span></span><span class="valor">R$ 909.752,52</span></div>
+<div class="barra"><span class="rotulo">2026-05</span><span class="trilho"><span class="preenchimento" style="width:70.0%"></span></span><span class="valor">R$ 767.218,49</span></div>
+<div class="barra"><span class="rotulo">2026-06</span><span class="trilho"><span class="preenchimento" style="width:73.1%"></span></span><span class="valor">R$ 801.777,31</span></div>
+<div class="barra"><span class="rotulo">2026-07</span><span class="trilho"><span class="preenchimento" style="width:87.8%"></span></span><span class="valor">R$ 962.066,40</span></div>
+<div class="barra"><span class="rotulo">2026-08</span><span class="trilho"><span class="preenchimento" style="width:86.2%"></span></span><span class="valor">R$ 944.805,57</span></div>
+<div class="barra"><span class="rotulo">2026-09</span><span class="trilho"><span class="preenchimento" style="width:85.7%"></span></span><span class="valor">R$ 939.693,51</span></div>
+<div class="barra"><span class="rotulo">2026-10</span><span class="trilho"><span class="preenchimento" style="width:69.0%"></span></span><span class="valor">R$ 756.298,29</span></div>
+<div class="barra"><span class="rotulo">2026-11</span><span class="trilho"><span class="preenchimento" style="width:100.0%"></span></span><span class="valor">R$ 1.096.184,36</span></div>
+
+  <h2>Receita por canal</h2>
+  <div class="barra"><span class="rotulo">E-commerce</span><span class="trilho"><span class="preenchimento" style="width:100.0%"></span></span><span class="valor">R$ 6.270.889,17</span></div>
+<div class="barra"><span class="rotulo">Representante</span><span class="trilho"><span class="preenchimento" style="width:84.1%"></span></span><span class="valor">R$ 5.274.190,72</span></div>
+<div class="barra"><span class="rotulo">Marketplace</span><span class="trilho"><span class="preenchimento" style="width:45.2%"></span></span><span class="valor">R$ 2.836.017,04</span></div>
+<div class="barra"><span class="rotulo">Loja física</span><span class="trilho"><span class="preenchimento" style="width:32.2%"></span></span><span class="valor">R$ 2.020.972,53</span></div>
+<div class="barra"><span class="rotulo">Não informado</span><span class="trilho"><span class="preenchimento" style="width:3.4%"></span></span><span class="valor">R$ 212.890,09</span></div>
+
+  <h2>Receita por categoria</h2>
+  <div class="barra"><span class="rotulo">Equipamentos</span><span class="trilho"><span class="preenchimento" style="width:100.0%"></span></span><span class="valor">R$ 5.493.039,42</span></div>
+<div class="barra"><span class="rotulo">Informática</span><span class="trilho"><span class="preenchimento" style="width:91.4%"></span></span><span class="valor">R$ 5.018.786,77</span></div>
+<div class="barra"><span class="rotulo">Mobília</span><span class="trilho"><span class="preenchimento" style="width:79.7%"></span></span><span class="valor">R$ 4.377.366,49</span></div>
+<div class="barra"><span class="rotulo">Embalagens</span><span class="trilho"><span class="preenchimento" style="width:10.9%"></span></span><span class="valor">R$ 596.476,03</span></div>
+<div class="barra"><span class="rotulo">Limpeza</span><span class="trilho"><span class="preenchimento" style="width:10.3%"></span></span><span class="valor">R$ 565.621,22</span></div>
+<div class="barra"><span class="rotulo">Papelaria</span><span class="trilho"><span class="preenchimento" style="width:10.3%"></span></span><span class="valor">R$ 563.669,62</span></div>
+
+  <h2>Dez produtos de maior receita fictícia</h2>
+  <div class="rolagem"><table><thead><tr><th>Produto</th><th>Categoria</th><th>Pedidos</th><th>Itens</th><th>Receita líquida</th><th>Margem</th></tr></thead><tbody><tr><td>Notebook Linha Corporativa</td><td>informatica</td><td>126</td><td>739</td><td>R$ 2.942.175,11</td><td>25,63%</td></tr><tr><td>Coletor de Dados</td><td>equipamentos</td><td>133</td><td>762</td><td>R$ 1.618.254,71</td><td>26,07%</td></tr><tr><td>Cadeira Ergonômica</td><td>mobilia</td><td>125</td><td>838</td><td>R$ 1.233.066,89</td><td>23,01%</td></tr><tr><td>Impressora de Etiquetas</td><td>equipamentos</td><td>121</td><td>783</td><td>R$ 1.097.494,69</td><td>35,66%</td></tr><tr><td>Nobreak 1200 VA</td><td>equipamentos</td><td>148</td><td>1.009</td><td>R$ 1.036.393,01</td><td>40,46%</td></tr><tr><td>Armário de Aço</td><td>mobilia</td><td>147</td><td>1.002</td><td>R$ 929.708,17</td><td>37,27%</td></tr><tr><td>Mesa de Trabalho 140 cm</td><td>mobilia</td><td>128</td><td>762</td><td>R$ 920.969,99</td><td>36,42%</td></tr><tr><td>Monitor 24 Polegadas</td><td>informatica</td><td>120</td><td>743</td><td>R$ 817.555,49</td><td>27,34%</td></tr><tr><td>Balança de Bancada</td><td>equipamentos</td><td>152</td><td>976</td><td>R$ 802.918,42</td><td>29,37%</td></tr><tr><td>Dock Station USB C</td><td>informatica</td><td>158</td><td>1.080</td><td>R$ 646.721,18</td><td>36,32%</td></tr></tbody></table></div>
+
+  <h2>Recorrência de clientes</h2>
+  <div class="rolagem"><table><thead><tr><th>Faixa</th><th>Clientes</th><th>Receita líquida</th><th>Participação</th></tr></thead><tbody><tr><td>1 pedido</td><td>111</td><td>R$ 1.227.986,45</td><td>7,39%</td></tr><tr><td>2 a 3 pedidos</td><td>193</td><td>R$ 4.902.782,14</td><td>29,51%</td></tr><tr><td>4 a 6 pedidos</td><td>104</td><td>R$ 4.998.079,76</td><td>30,08%</td></tr><tr><td>7 ou mais pedidos</td><td>51</td><td>R$ 5.486.111,20</td><td>33,02%</td></tr></tbody></table></div>
+
+  <h2>Qualidade e conferência</h2>
+  <p>A limpeza registrou 106 ocorrências entre duplicados removidos, linhas
+  inválidas rejeitadas e campos faltantes tratados, cada uma com tabela e regra no arquivo
+  qualidade_dados.csv. Depois da carga, eu recalculo receita, pedidos, ticket médio, margem e
+  itens só com SQL e comparo com o pandas: 5 indicadores conferidos, diferença
+  máxima de 0.0031. Se divergir, a pipeline para
+  com erro em vez de publicar número errado.</p>
+
+  <h2>Quer isso nos dados da sua empresa?</h2>
+  <p>Eu adapto esta estrutura para a sua exportação real, com as suas regras de negócio e o
+  dashboard que a sua gestão precisa. Fale comigo direto no WhatsApp, em um toque:</p>
+  <a class="botao" href="https://wa.me/5512996262600">Chamar a Luduranoficiall no WhatsApp</a>
+
+  <footer>Luduranoficiall. Página estática gerada pela própria pipeline, sem JavaScript e sem
+  biblioteca de gráfico. Dados e valores 100% fictícios de demonstração.</footer>
+</main>
+</body>
+</html>

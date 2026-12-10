@@ -1,0 +1,21 @@
+cliente_id,nome,segmento,pedidos,receita_liquida,primeira_compra,ultima_compra
+9,Cliente Fictício 009,educacao,17,216080.55,2025-01-09,2026-11-14
+5,Cliente Fictício 005,educacao,15,201804.29,2025-04-25,2026-11-23
+1,Cliente Fictício 001,industria,15,193644.31,2025-01-06,2026-10-08
+2,Cliente Fictício 002,servicos,18,178188.24,2025-02-22,2026-11-29
+17,Cliente Fictício 017,servicos,16,176325.25,2025-07-11,2026-11-05
+15,Cliente Fictício 015,logistica,14,164429.25,2025-02-05,2026-11-29
+28,Cliente Fictício 028,varejo,13,161241.42,2025-03-10,2026-11-05
+48,Cliente Fictício 048,saude,7,160455.87,2025-01-16,2026-09-18
+16,Cliente Fictício 016,educacao,17,158909.59,2025-01-01,2026-09-17
+24,Cliente Fictício 024,saude,20,158213.63,2025-02-13,2026-10-25
+6,Cliente Fictício 006,educacao,16,156016.29,2025-04-04,2026-10-05
+140,Cliente Fictício 140,varejo,7,154749.71,2025-08-15,2026-10-15
+4,Cliente Fictício 004,varejo,12,153504.44,2025-02-22,2026-08-13
+7,Cliente Fictício 007,industria,18,153276.46,2025-01-20,2026-10-06
+27,Cliente Fictício 027,varejo,13,141448.88,2025-03-02,2026-11-17
+3,Cliente Fictício 003,saude,15,134694.65,2025-06-05,2026-11-11
+46,Cliente Fictício 046,varejo,10,126406.26,2025-01-14,2026-08-17
+26,Cliente Fictício 026,varejo,12,120441.28,2025-07-15,2026-11-15
+18,Cliente Fictício 018,varejo,14,119904.17,2025-02-27,2026-10-02
+13,Cliente Fictício 013,industria,12,110032.4,2025-01-09,2026-09-20

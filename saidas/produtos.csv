@@ -1,0 +1,37 @@
+produto_id,produto,categoria,pedidos,receita_liquida,margem_bruta,itens_vendidos,ticket_medio,margem_percentual,participacao_percentual
+1,Notebook Linha Corporativa,informatica,126,2942175.11,753951.77,739,23350.6,25.63,17.71
+34,Coletor de Dados,equipamentos,133,1618254.71,421952.81,762,12167.33,26.07,9.74
+8,Cadeira Ergonômica,mobilia,125,1233066.89,283721.83,838,9864.54,23.01,7.42
+31,Impressora de Etiquetas,equipamentos,121,1097494.69,391400.95,783,9070.2,35.66,6.61
+35,Nobreak 1200 VA,equipamentos,148,1036393.01,419288.61,1009,7002.66,40.46,6.24
+9,Armário de Aço,mobilia,147,929708.17,346474.03,1002,6324.55,37.27,5.6
+7,Mesa de Trabalho 140 cm,mobilia,128,920969.99,335395.85,762,7195.08,36.42,5.54
+2,Monitor 24 Polegadas,informatica,120,817555.49,223489.84,743,6812.96,27.34,4.92
+33,Balança de Bancada,equipamentos,152,802918.42,235842.9,976,5282.36,29.37,4.83
+5,Dock Station USB C,informatica,158,646721.18,234863.18,1080,4093.17,36.32,3.89
+36,Roteador Corporativo,equipamentos,132,591836.66,173078.18,798,4483.61,29.24,3.56
+11,Gaveteiro Volante,mobilia,161,553436.83,176308.82,1127,3437.5,31.86,3.33
+10,Estante Modular,mobilia,121,540364.16,196879.69,779,4465.82,36.43,3.25
+32,Leitor de Código de Barras,equipamentos,146,346141.93,137915.33,842,2370.84,39.84,2.08
+6,Headset de Atendimento,informatica,158,277061.64,106640.04,1020,1753.55,38.49,1.67
+3,Teclado Mecânico,informatica,107,218325.46,78492.2,679,2040.42,35.95,1.31
+18,Toner Compatível,papelaria,140,204896.85,71135.69,923,1463.55,34.72,1.23
+12,Suporte de Monitor,mobilia,148,199820.45,79732.73,996,1350.14,39.9,1.2
+13,Caixa de Papel A4,papelaria,131,149506.73,32756.48,855,1141.27,21.91,0.9
+26,Álcool 70 Caixa,limpeza,146,143474.94,34724.75,1037,982.71,24.2,0.86
+27,Papel Toalha Fardo,limpeza,130,137308.49,47053.79,867,1056.22,34.27,0.83
+19,Caixa de Papelão Pacote,embalagens,125,125397.56,45885.8,843,1003.18,36.59,0.75
+4,Mouse Sem Fio,informatica,133,116947.88,23567.65,851,879.31,20.15,0.7
+24,Cantoneira de Papelão Pacote,embalagens,149,114368.08,46288.67,959,767.57,40.47,0.69
+21,Plástico Bolha Rolo,embalagens,124,103046.36,23997.08,804,831.02,23.29,0.62
+29,Desinfetante Concentrado,limpeza,135,98975.06,39540.86,890,733.15,39.95,0.6
+20,Fita Adesiva Caixa,embalagens,116,88672.2,25024.92,811,764.42,28.22,0.53
+23,Filme Stretch Rolo,embalagens,144,85120.8,29760.36,927,591.12,34.96,0.51
+22,Envelope de Segurança Pacote,embalagens,144,79871.03,26834.31,968,554.66,33.6,0.48
+28,Sabonete Líquido 5 L,limpeza,149,78527.98,31688.03,953,527.03,40.35,0.47
+25,Detergente Profissional 5 L,limpeza,143,70055.26,22376.67,953,489.9,31.94,0.42
+15,Pasta Suspensa Pacote,papelaria,152,66498.75,22721.17,917,437.49,34.17,0.4
+17,Caderno Executivo,papelaria,135,56739.6,16265.79,887,420.29,28.67,0.34
+14,Kit de Canetas,papelaria,134,49499.72,10567.25,909,369.4,21.35,0.3
+30,Luva Descartável Caixa,limpeza,136,37279.5,8775.18,832,274.11,23.54,0.22
+16,Etiqueta Adesiva Rolo,papelaria,137,36527.98,9923.19,883,266.63,27.17,0.22

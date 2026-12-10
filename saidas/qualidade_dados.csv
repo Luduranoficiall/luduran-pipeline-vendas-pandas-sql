@@ -1,0 +1,12 @@
+tabela,regra,registros
+clientes,duplicado por cliente_id,5
+pedidos,id ou data do pedido inválidos,1
+pedidos,status fora do domínio,1
+pedidos,cliente inexistente,1
+pedidos,duplicado por pedido_id,10
+pedidos,vendedor faltante mantido como nulo,48
+pedidos,canal faltante classificado como nao_informado,21
+itens,"quantidade, preço ou desconto fora da regra",2
+itens,pedido inexistente,1
+itens,produto inexistente,1
+itens,"duplicado por pedido_id, produto_id",15

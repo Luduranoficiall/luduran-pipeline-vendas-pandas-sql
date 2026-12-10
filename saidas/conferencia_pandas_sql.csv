@@ -1,0 +1,6 @@
+indicador,pandas,sql,diferenca_absoluta,confere
+receita_liquida,16614959.55,16614959.55,0.0027,True
+pedidos_concluidos,1644.0,1644.0,0.0,True
+ticket_medio,10106.42,10106.42,0.0031,True
+margem_percentual,31.08,31.08,0.0023,True
+itens_vendidos,32004.0,32004.0,0.0,True

@@ -1,0 +1,1814 @@
+pedido_id,cliente_id,vendedor_id,canal,data_pedido,status
+1,23,8.0,representante,28/07/2025,concluído
+2,382,3.0,E-commerce,2026-07-26,Concluído
+3,380,,Representante,02/03/2025,concluido
+4,516,5.0,marketplace,08/03/2026,concluído
+5,232,2.0,Marketplace,2025-11-05,concluido
+6,279,2.0,ecommerce,2025-12-09,concluido
+7,336,5.0,Loja online,2026-01-16,concluído
+8,198,6.0,Representante,07/09/2025,concluído
+9,202,1.0,Loja online,2026-08-22,concluido
+10,410,4.0,representante,17/11/2025,concluido
+11,458,6.0,Loja física,2026-09-02, CONCLUIDO 
+12,200,7.0,Loja online,2026-02-12,Cancelado
+13,450,7.0,E-commerce,15/09/2026,concluído
+14,8,7.0,Representante,24/08/2026,Concluído
+15,163,4.0,E-commerce,2026-10-08,devolvido
+16,28,4.0,E-commerce,26/07/2026,Cancelado
+17,72,8.0,representante,2025-12-28,concluído
+18,446,3.0,Loja física,29/03/2026,concluído
+19,4,4.0,E-commerce,2026-08-13,Concluído
+20,365,3.0,Marketplace,2025-12-25, CONCLUIDO 
+21,468,2.0,Marketplace,2026-07-14,concluído
+22,89,1.0,representante,2025-07-23,concluido
+23,207,5.0,loja_fisica,09/09/2026, CONCLUIDO 
+24,78,2.0,Loja online,2025-06-22, CONCLUIDO 
+25,10,3.0,E-commerce,2026-02-28, CONCLUIDO 
+26,97,1.0,Marketplace,25/03/2026, CONCLUIDO 
+27,201,6.0,Loja física,30/03/2025,concluido
+28,142,,Marketplace,2026-06-01,Concluído
+29,59,4.0,ecommerce,2025-03-26,concluido
+30,503,8.0,Loja online,2025-09-24,Concluído
+31,19,2.0,ecommerce,19/03/2026, CONCLUIDO 
+32,6,5.0,loja_fisica,2026-07-04,concluído
+33,123,5.0,representante,20/08/2026, CONCLUIDO 
+34,364,8.0,E-commerce,21/06/2026,Concluído
+35,1,8.0,Loja online,17/06/2026,concluido
+36,297,4.0,ecommerce,02/01/2026,concluído
+37,280,5.0,Representante,2025-03-08,concluído
+38,190,4.0,Representante,2026-09-08, CONCLUIDO 
+39,377,6.0,E-commerce,2025-06-05, CONCLUIDO 
+40,348,5.0,ecommerce,13/09/2025, CONCLUIDO 
+41,25,8.0,marketplace,2026-07-20,concluido
+42,84,4.0,Loja online,2026-09-14, CONCLUIDO 
+43,85,7.0,representante,2026-11-05,cancelado
+44,94,2.0,Loja física,2025-01-08,concluido
+45,6,8.0,marketplace,13/08/2025,concluído
+46,169,4.0,E-commerce,2025-12-24,concluído
+47,128,4.0,marketplace,2026-10-14,concluído
+48,368,8.0,representante,2025-03-15, CONCLUIDO 
+49,36,8.0,loja_fisica,2026-03-04, CONCLUIDO 
+50,317,4.0,marketplace,14/08/2026, CONCLUIDO 
+51,74,5.0,Representante,2026-07-14,concluído
+52,96,8.0,marketplace,2025-09-10,cancelado
+53,24,8.0,Loja online,2025-10-17,Concluído
+54,3,3.0,Loja online,05/06/2025,Concluído
+55,121,2.0,Representante,2026-04-19, CONCLUIDO 
+56,204,4.0,E-commerce,2026-07-26,Concluído
+57,69,2.0,E-commerce,2026-03-27,concluido
+58,420,6.0,representante,16/09/2026, CONCLUIDO 
+59,5,3.0,Loja online,2026-05-12,CANCELADO
+60,348,6.0,representante,26/07/2026,Devolvido
+61,116,7.0,Representante,17/05/2025, CONCLUIDO 
+62,2,1.0,Representante,2026-05-17,Concluído
+63,174,3.0,marketplace,04/02/2025,concluído
+64,11,1.0,representante,2026-02-17,Concluído
+65,133,2.0,Marketplace,21/06/2025,concluído
+66,3,2.0,representante,2026-03-01, CONCLUIDO 
+67,6,5.0,ecommerce,2026-11-19,devolvido
+68,305,4.0,representante,21/11/2026,concluído
+69,132,4.0,ecommerce,2026-10-20,concluido
+70,100,7.0,Loja física,24/07/2025, CONCLUIDO 
+71,86,5.0,Loja online,30/10/2026,devolvido
+72,94,3.0,Representante,2025-05-01, CONCLUIDO 
+73,6,6.0,loja_fisica,2025-07-05,Concluído
+74,285,2.0,Loja física,2025-11-07, DEVOLVIDO
+75,40,5.0,Loja online,2025-12-01,concluido
+76,46,6.0,Representante,23/08/2025,concluído
+77,125,6.0,loja_fisica,2026-09-26,concluído
+78,138,4.0,,2025-07-30, CONCLUIDO 
+79,9,,marketplace,07/07/2026, CONCLUIDO 
+80,52,3.0,ecommerce,17/08/2025, CONCLUIDO 
+81,29,1.0,E-commerce,26/05/2025, CONCLUIDO 
+82,478,3.0,marketplace,2025-08-17,concluído
+83,30,6.0,E-commerce,29/01/2026, CONCLUIDO 
+84,437,8.0,E-commerce,2025-08-25,Concluído
+85,3,6.0,representante,10/09/2026,Concluído
+86,463,3.0,E-commerce,06/09/2026,Concluído
+87,7,1.0,representante,2026-06-24,Concluído
+88,24,,E-commerce,19/05/2025,concluido
+89,4,1.0,Representante,17/12/2025,Cancelado
+90,413,8.0,Marketplace,14/05/2026, CONCLUIDO 
+91,65,3.0,representante,2026-09-08, CONCLUIDO 
+92,500,4.0,Representante,18/11/2026,concluido
+93,106,1.0,Loja online,2025-09-06,Concluído
+94,92,1.0,representante,29/11/2026,concluido
+95,180,5.0,Representante,2025-02-01,concluído
+96,215,2.0,ecommerce,2026-10-15,Concluído
+97,120,8.0,Loja física,02/12/2025,Concluído
+98,367,2.0,E-commerce,2025-09-28,concluido
+99,30,1.0,Marketplace,09/04/2025,Concluído
+100,7,5.0,Representante,2025-12-17,concluído
+101,16,7.0,Representante,2026-03-08,concluído
+102,18,2.0,ecommerce,02/10/2026,concluido
+103,159,1.0,ecommerce,2025-03-16,concluido
+104,15,1.0,Representante,09/07/2026,concluido
+105,52,6.0,Marketplace,03/11/2026,Concluído
+106,9,7.0,Loja online,14/05/2026,concluido
+107,22,6.0,marketplace,27/04/2025, CONCLUIDO 
+108,24,8.0,ecommerce,2025-11-08,concluído
+109,82,4.0,ecommerce,2025-10-10,concluído
+110,497,3.0,Loja física,2026-04-13, DEVOLVIDO
+111,18,4.0,Representante,2026-07-09,CANCELADO
+112,310,7.0,E-commerce,2025-08-07,concluído
+113,82,4.0,loja_fisica,25/08/2026,concluído
+114,96,6.0,Loja online,27/07/2025,Concluído
+115,63,2.0,loja_fisica,2025-12-25,Concluído
+116,11,6.0,marketplace,11/02/2025,CANCELADO
+117,100,3.0,E-commerce,2025-09-21,concluído
+118,236,4.0,Loja online,02/11/2026,concluido
+119,139,3.0,representante,2026-11-29,Concluído
+120,43,,representante,2025-06-22, CONCLUIDO 
+121,85,2.0,representante,13/06/2026, CONCLUIDO 
+122,2,7.0,Representante,11/05/2026,Concluído
+123,339,5.0,Marketplace,2026-08-19,concluido
+124,42,7.0,ecommerce,2026-06-14,Concluído
+125,393,4.0,ecommerce,2026-04-29,concluído
+126,15,6.0,ecommerce,2026-08-24, CONCLUIDO 
+127,103,6.0,marketplace,2025-11-07,Concluído
+128,222,2.0,representante,29/08/2026,Concluído
+129,455,6.0,Marketplace,2025-03-15,concluído
+130,434,2.0,Loja física,2025-02-05,Cancelado
+131,174,2.0,Loja online,24/01/2026, CONCLUIDO 
+132,348,3.0,representante,15/10/2026,Concluído
+133,141,5.0,Marketplace,2025-07-19,concluido
+134,24,6.0,ecommerce,2026-01-08,concluído
+135,108,6.0,E-commerce,27/08/2026, CONCLUIDO 
+136,255,5.0,Loja online,2026-11-30,concluído
+137,51,5.0,Loja online,25/04/2026, DEVOLVIDO
+138,102,6.0,Marketplace,2025-10-29,concluido
+139,20,6.0,ecommerce,2025-05-25,Concluído
+140,78,4.0,Representante,24/06/2026,concluído
+141,184,8.0,representante,21/07/2026,concluído
+142,57,5.0,E-commerce,2025-07-15, CONCLUIDO 
+143,4,8.0,representante,2025-05-20,concluido
+144,129,7.0,ecommerce,02/09/2025,concluído
+145,88,3.0,ecommerce,23/10/2025,concluido
+146,15,3.0,ecommerce,2025-11-29,concluido
+147,129,1.0,E-commerce,2026-04-25,Concluído
+148,42,1.0,marketplace,05/11/2026, CONCLUIDO 
+149,101,1.0,Representante,2025-11-17,concluido
+150,429,6.0,representante,2026-01-24,CANCELADO
+151,178,7.0,representante,2025-02-07,concluído
+152,46,3.0,Representante,14/06/2026,concluido
+153,370,1.0,loja_fisica,15/07/2026,concluido
+154,39,1.0,Loja online,23/07/2026,concluído
+155,422,2.0,Representante,13/12/2025,Concluído
+156,14,8.0,E-commerce,20/08/2025, CONCLUIDO 
+157,192,6.0,E-commerce,15/04/2026, CONCLUIDO 
+158,165,2.0,ecommerce,2025-12-15,concluído
+159,339,,Loja física,2026-10-26,Concluído
+160,38,5.0,Representante,2025-04-05,concluído
+161,170,6.0,Loja online,2026-10-19,concluído
+162,101,4.0,Loja física,02/05/2025,Concluído
+163,34,2.0,marketplace,2025-09-04,concluido
+164,135,1.0,representante,13/01/2025,Concluído
+165,44,8.0,E-commerce,2026-08-18,Concluído
+166,19,6.0,Representante,2025-12-27,Cancelado
+167,480,7.0,loja_fisica,2026-08-02,Concluído
+168,448,8.0,Representante,11/05/2025,Concluído
+169,126,8.0,marketplace,2026-02-25,concluído
+170,12,8.0,marketplace,2026-07-30,concluído
+171,32,7.0,E-commerce,2026-08-12,Concluído
+172,367,8.0,loja_fisica,2025-08-13,concluído
+173,26,8.0,representante,05/03/2026,Concluído
+174,306,3.0,Marketplace,2025-04-26, CONCLUIDO 
+175,297,7.0,Representante,2025-03-27,concluido
+176,27,7.0,Marketplace,2026-07-23,CANCELADO
+177,108,5.0,Marketplace,2025-09-17,concluido
+178,25,2.0,representante,2026-11-28,concluído
+179,201,7.0,Marketplace,11/04/2026,concluido
+180,374,5.0,loja_fisica,2025-01-12, CONCLUIDO 
+181,134,1.0,Loja online,15/06/2025,concluido
+182,373,7.0,Loja online,2025-02-15,Cancelado
+183,296,6.0,Representante,31/12/2025,concluído
+184,2,7.0,Marketplace,22/02/2025, CONCLUIDO 
+185,131,8.0,marketplace,2025-03-15,concluído
+186,200,4.0,E-commerce,2026-01-19, CONCLUIDO 
+187,82,2.0,Loja física,2026-08-31,concluido
+188,24,4.0,marketplace,11/07/2025,concluido
+189,419,8.0,marketplace,2026-08-24,Concluído
+190,29,7.0,Representante,2025-11-01,Concluído
+191,45,2.0,Representante,2025-05-25,CANCELADO
+192,375,3.0,E-commerce,2025-09-18,concluído
+193,183,2.0,ecommerce,2025-06-26,Concluído
+194,360,6.0,representante,27/10/2026,concluido
+195,5,2.0,marketplace,22/06/2026, CONCLUIDO 
+196,86,1.0,representante,27/03/2026,concluido
+197,113,8.0,Marketplace,2026-11-24, CONCLUIDO 
+198,151,4.0,Marketplace,2026-06-07, CONCLUIDO 
+199,352,7.0,ecommerce,2026-11-27,Concluído
+200,471,6.0,Loja online,2026-04-17,Concluído
+201,387,3.0,Representante,2026-06-18, CONCLUIDO 
+202,82,,Representante,2026-09-21, CONCLUIDO 
+203,30,5.0,marketplace,2025-08-30,concluido
+204,52,3.0,Loja online,2026-05-27, CONCLUIDO 
+205,438,8.0,Marketplace,26/05/2026,Concluído
+206,156,7.0,loja_fisica,2025-10-06, CONCLUIDO 
+207,151,4.0,E-commerce,13/02/2026,concluido
+208,298,8.0,Representante,2026-11-20,concluído
+209,231,8.0,Marketplace,12/10/2025,Cancelado
+210,451,4.0,Marketplace,03/02/2026,Concluído
+211,286,4.0,E-commerce,22/10/2026,Concluído
+212,12,1.0,E-commerce,2026-07-24,concluído
+213,4,8.0,Loja física,20/07/2026,concluido
+214,10,8.0,marketplace,2026-05-26, CONCLUIDO 
+215,393,6.0,marketplace,2026-11-09,concluído
+216,47,3.0,Loja online,2026-06-01,Concluído
+217,99,2.0,Loja online,2026-08-22,concluido
+218,287,2.0,representante,07/02/2026,concluído
+219,15,8.0,loja_fisica,2026-05-15, CONCLUIDO 
+220,394,8.0,representante,2026-05-17, DEVOLVIDO
+221,178,3.0,representante,21/05/2026,concluido
+222,15,1.0,representante,2026-11-22,CANCELADO
+223,220,2.0,Representante,21/09/2025,concluído
+224,214,8.0,E-commerce,2026-08-24,Concluído
+225,344,2.0,Loja física,03/05/2026, CONCLUIDO 
+226,13,2.0,representante,2025-06-28, CONCLUIDO 
+227,408,6.0,Loja online,2025-02-01,Concluído
+228,5,4.0,marketplace,2026-05-29,concluído
+229,442,7.0,E-commerce,31/01/2025,concluído
+230,446,6.0,loja_fisica,2025-03-24,devolvido
+231,399,3.0,E-commerce,2026-04-19,concluido
+232,89,8.0,Representante,2026-03-03,Concluído
+233,145,2.0,Marketplace,27/11/2025,Concluído
+234,387,5.0,Representante,08/10/2026,Concluído
+235,446,5.0,E-commerce,2026-07-15,concluido
+236,57,2.0,ecommerce,2025-05-12,concluido
+237,16,2.0,ecommerce,2026-06-04,concluido
+238,8,5.0,ecommerce,2025-11-01,Concluído
+239,9,7.0,Marketplace,2025-08-04, CONCLUIDO 
+240,271,5.0,Marketplace,28/07/2025,concluido
+241,104,4.0,representante,2025-08-17,concluido
+242,205,5.0,representante,13/03/2025, CONCLUIDO 
+243,116,7.0,Loja física,07/01/2026, CONCLUIDO 
+244,506,2.0,ecommerce,18/10/2025, CONCLUIDO 
+245,402,5.0,ecommerce,2025-09-03,concluído
+246,395,2.0,E-commerce,2025-05-29, CONCLUIDO 
+247,83,3.0,marketplace,2025-04-14,Concluído
+248,6,7.0,Representante,2026-09-12,Concluído
+249,382,3.0,Representante,08/01/2026, CONCLUIDO 
+250,19,8.0,Loja física,02/10/2026, CONCLUIDO 
+251,44,6.0,Marketplace,04/09/2025, CONCLUIDO 
+252,21,5.0,E-commerce,22/08/2025,Devolvido
+253,135,7.0,Representante,2026-08-16,concluído
+254,486,5.0,representante,2025-10-15, CONCLUIDO 
+255,371,4.0,E-commerce,2026-04-09,Concluído
+256,459,8.0,Loja online,10/02/2025,concluído
+257,282,8.0,Marketplace,2025-01-05, CONCLUIDO 
+258,144,1.0,Loja online,2026-09-15,Cancelado
+259,222,,ecommerce,2026-07-23,concluido
+260,157,3.0,,12/11/2026,concluído
+261,23,6.0,ecommerce,17/03/2026, CONCLUIDO 
+262,169,7.0,E-commerce,26/01/2026,concluído
+263,8,2.0,representante,2025-05-16, CONCLUIDO 
+264,113,3.0,representante,14/03/2025, CONCLUIDO 
+265,32,3.0,E-commerce,2026-08-05,Devolvido
+266,32,2.0,Loja física,05/11/2026,concluído
+267,38,3.0,Representante,2025-02-01, CONCLUIDO 
+268,136,1.0,ecommerce,2026-05-11, CONCLUIDO 
+269,126,4.0,Loja online,16/05/2026,Cancelado
+270,246,5.0,representante,2025-12-08, CONCLUIDO 
+271,274,4.0,loja_fisica,2025-02-06,concluido
+272,123,6.0,representante,24/05/2025,concluído
+273,324,2.0,marketplace,2025-12-06, DEVOLVIDO
+274,84,2.0,Representante,2026-02-28,concluido
+275,3,3.0,E-commerce,2026-09-25,concluido
+276,208,7.0,E-commerce,2026-06-14,Concluído
+277,169,7.0,Loja física,2025-11-16, DEVOLVIDO
+278,13,3.0,Loja online,10/01/2026,concluído
+279,218,1.0,ecommerce,2026-03-31, CONCLUIDO 
+280,239,2.0,representante,2026-02-23,concluído
+281,487,7.0,ecommerce,2025-03-18,concluido
+282,152,5.0,Loja online,08/05/2026, CONCLUIDO 
+283,203,8.0,Marketplace,16/08/2025,devolvido
+284,517,2.0,loja_fisica,2026-03-05,Concluído
+285,136,3.0,marketplace,2026-09-10,concluído
+286,18,8.0,representante,26/04/2026,concluido
+287,14,3.0,Marketplace,25/04/2026,concluido
+288,69,2.0,marketplace,19/02/2026,Concluído
+289,33,,Marketplace,2025-09-10,Concluído
+290,68,2.0,E-commerce,14/08/2025,concluido
+291,199,1.0,E-commerce,2026-10-27,concluido
+292,30,3.0,ecommerce,2025-07-20, CONCLUIDO 
+293,285,1.0,E-commerce,03/06/2026,concluido
+294,146,5.0,loja_fisica,10/10/2026,Concluído
+295,13,3.0,Marketplace,2026-04-18, CONCLUIDO 
+296,256,2.0,Loja online,08/06/2026,concluído
+297,139,3.0,ecommerce,2026-03-22,concluído
+298,6,4.0,marketplace,2025-11-15,Concluído
+299,162,7.0,E-commerce,2026-06-11,concluído
+300,149,4.0,representante,2026-02-04, CONCLUIDO 
+301,57,8.0,representante,13/03/2025, CONCLUIDO 
+302,432,5.0,Loja online,23/09/2025, CONCLUIDO 
+303,11,7.0,E-commerce,2026-04-26,concluído
+304,24,4.0,Marketplace,2026-02-22,concluido
+305,7,5.0,E-commerce,2026-02-18,concluído
+306,261,5.0,ecommerce,2025-07-10,Concluído
+307,391,3.0,representante,2026-08-03,Concluído
+308,66,8.0,Representante,2026-10-24,concluido
+309,196,6.0,representante,2026-05-05, CONCLUIDO 
+310,25,1.0,E-commerce,10/08/2025,concluído
+311,396,,Loja online,2026-11-18, CONCLUIDO 
+312,96,7.0,ecommerce,2026-06-17, CONCLUIDO 
+313,93,3.0,representante,2026-07-25,concluído
+314,15,8.0,ecommerce,05/04/2026, CONCLUIDO 
+315,7,2.0,representante,2025-07-17,Concluído
+316,1,5.0,representante,13/03/2026, CONCLUIDO 
+317,126,3.0,E-commerce,2026-06-07,concluido
+318,14,7.0,loja_fisica,2025-10-27,CANCELADO
+319,38,3.0,ecommerce,2026-10-05,concluído
+320,67,4.0,loja_fisica,2026-10-27, CONCLUIDO 
+321,454,8.0,loja_fisica,2026-03-17,concluido
+322,390,4.0,Representante,2025-09-11,concluído
+323,87,3.0,representante,2026-09-06, CONCLUIDO 
+324,389,5.0,E-commerce,2025-04-20,concluido
+325,41,3.0,loja_fisica,2025-08-19,Concluído
+326,96,8.0,Representante,2026-09-05,concluido
+327,301,6.0,marketplace,23/03/2025,concluido
+328,18,2.0,Marketplace,2025-06-13, CONCLUIDO 
+329,29,8.0,representante,2025-09-10,concluido
+330,264,8.0,Loja física,22/03/2025,Devolvido
+331,70,8.0,marketplace,2026-06-15,concluido
+332,23,8.0,representante,2026-07-04,devolvido
+333,325,,ecommerce,11/01/2026,concluido
+334,140,8.0,Representante,2025-11-10,concluído
+335,46,7.0,Representante,2026-05-22, CONCLUIDO 
+336,455,3.0,representante,2026-09-12,concluido
+337,359,1.0,Representante,2026-11-18,concluido
+338,10,5.0,Marketplace,2025-08-03,Concluído
+339,139,1.0,representante,2025-08-25,concluido
+340,28,6.0,ecommerce,08/06/2026,Concluído
+341,146,7.0,marketplace,2026-08-29,concluido
+342,10,1.0,Loja online,18/06/2025, CONCLUIDO 
+343,8,4.0,Loja online,15/06/2026,cancelado
+344,120,1.0,E-commerce,11/07/2026,cancelado
+345,246,8.0,Loja física,2025-10-06, CONCLUIDO 
+346,27,3.0,Marketplace,2026-11-09,concluido
+347,4,8.0,representante,2025-10-28,concluído
+348,22,4.0,ecommerce,07/10/2026,concluido
+349,190,4.0,Marketplace,2026-05-15,concluido
+350,372,7.0,representante,21/06/2026,concluido
+351,133,5.0,marketplace,09/11/2025,concluido
+352,17,2.0,E-commerce,22/02/2026,Concluído
+353,14,8.0,Marketplace,2025-10-29,concluido
+354,20,4.0,ecommerce,2025-06-04,concluído
+355,12,7.0,Loja física,2025-01-16,concluido
+356,379,3.0,Loja física,12/09/2025, CONCLUIDO 
+357,19,8.0,Loja física,2026-01-10,concluido
+358,18,6.0,representante,2026-01-07,concluido
+359,458,7.0,marketplace,30/10/2025,concluido
+360,146,8.0,Loja online,2026-02-28,concluido
+361,367,6.0,Representante,18/09/2026,Concluído
+362,136,8.0,ecommerce,09/03/2025, CONCLUIDO 
+363,119,1.0,ecommerce,21/06/2025,concluído
+364,64,3.0,Loja online,11/05/2026,concluído
+365,216,7.0,Marketplace,2026-04-28,concluido
+366,7,1.0,marketplace,2026-09-03, CONCLUIDO 
+367,21,,Loja física,2025-09-10,Concluído
+368,91,3.0,Representante,2025-05-13,concluido
+369,89,3.0,Representante,2026-09-20,concluído
+370,265,4.0,loja_fisica,17/11/2025, CONCLUIDO 
+371,103,8.0,Representante,2025-06-26,Cancelado
+372,19,1.0,Representante,2025-10-24,Concluído
+373,65,,Representante,2025-05-12,Concluído
+374,482,7.0,loja_fisica,2026-07-09,concluido
+375,284,,Loja online,2025-07-10,Concluído
+376,508,8.0,Representante,2025-01-03,concluido
+377,57,2.0,Loja online,2025-05-19,concluido
+378,21,3.0,ecommerce,16/08/2025, CONCLUIDO 
+379,28,2.0,loja_fisica,2026-09-10,concluído
+380,114,2.0,Loja física,06/01/2026,concluido
+381,419,2.0,Loja online,2026-11-25,concluído
+382,487,7.0,ecommerce,27/12/2025,Concluído
+383,430,8.0,representante,2026-09-14,Concluído
+384,114,8.0,marketplace,2025-03-23, CONCLUIDO 
+385,29,3.0,ecommerce,2025-12-02,Concluído
+386,327,5.0,Loja online,11/06/2026, CONCLUIDO 
+387,23,2.0,representante,2026-04-29, CONCLUIDO 
+388,149,1.0,ecommerce,2026-11-09,concluído
+389,47,5.0,marketplace,2026-09-08, CONCLUIDO 
+390,5,4.0,Loja física,2026-11-23,concluído
+391,128,4.0,representante,15/12/2025,concluído
+392,100,1.0,ecommerce,03/11/2025,Concluído
+393,45,3.0,E-commerce,17/01/2026,concluido
+394,249,8.0,ecommerce,2025-10-14,concluido
+395,423,2.0,E-commerce,2025-11-26,concluído
+396,150,6.0,ecommerce,2026-09-30,concluído
+397,47,7.0,Loja online,2026-07-04,concluído
+398,357,8.0,E-commerce,2025-10-15,cancelado
+399,75,8.0,marketplace,09/11/2025,concluído
+400,295,2.0,Marketplace,10/02/2025,concluído
+401,150,1.0,representante,2025-09-04,concluído
+402,20,6.0,Marketplace,09/01/2025, CONCLUIDO 
+403,86,6.0,Representante,23/06/2025,Concluído
+404,60,3.0,Loja online,2025-07-29,concluido
+405,334,2.0,Loja online,2026-11-15,concluído
+406,6,5.0,Loja online,2026-06-03,concluído
+407,157,1.0,ecommerce,2026-04-06,concluido
+408,310,5.0,Loja física,2026-08-17,concluído
+409,9,4.0,Marketplace,2026-01-16, CONCLUIDO 
+410,29,1.0,representante,2026-01-19, CONCLUIDO 
+411,97,5.0,representante,2025-02-28,Devolvido
+412,442,7.0,Representante,2025-04-18, CONCLUIDO 
+413,174,1.0,Marketplace,2025-10-08, CONCLUIDO 
+414,126,1.0,loja_fisica,04/05/2026,concluído
+415,32,3.0,E-commerce,26/01/2026,Concluído
+416,6,2.0,ecommerce,2026-10-05,concluido
+417,142,2.0,Loja online,23/07/2026, DEVOLVIDO
+418,30,4.0,Representante,23/06/2026,concluido
+419,209,2.0,E-commerce,2025-09-01,concluido
+420,65,8.0,Loja online,2026-06-01,concluído
+421,132,7.0,Loja online,2026-01-04,concluido
+422,26,5.0,loja_fisica,2026-07-25,concluido
+423,3,3.0,ecommerce,2026-02-27,Concluído
+424,108,7.0,marketplace,30/06/2026,Concluído
+425,37,4.0,Representante,08/02/2026, CONCLUIDO 
+426,440,8.0,representante,04/03/2025,Concluído
+427,330,1.0,Representante,18/05/2026,Concluído
+428,11,3.0,E-commerce,14/07/2026,CANCELADO
+429,9,5.0,ecommerce,28/04/2025,Concluído
+430,280,3.0,E-commerce,2026-04-25,Concluído
+431,1,6.0,representante,2026-02-04,concluído
+432,148,6.0,Loja online,2025-09-07, DEVOLVIDO
+433,244,5.0,ecommerce,2026-11-14,Cancelado
+434,253,3.0,Loja física,2026-11-14, CONCLUIDO 
+435,74,4.0,loja_fisica,2026-11-23,concluido
+436,175,4.0,representante,2025-02-18, CONCLUIDO 
+437,317,3.0,representante,13/09/2025,Concluído
+438,60,6.0,Loja online,04/11/2025,Concluído
+439,2,6.0,Representante,26/09/2026,concluido
+440,5,5.0,E-commerce,11/09/2025, CONCLUIDO 
+441,6,5.0,Loja física,28/12/2025,concluído
+442,16,3.0,Marketplace,2025-01-01,Concluído
+443,106,2.0,marketplace,2026-07-02,concluido
+444,17,1.0,E-commerce,06/03/2026,Concluído
+445,171,7.0,Loja online,2025-09-21,cancelado
+446,79,8.0,loja_fisica,23/10/2025,Concluído
+447,4,2.0,ecommerce,07/08/2026,concluido
+448,120,6.0,representante,2025-09-03, CONCLUIDO 
+449,152,8.0,Representante,2026-04-27,Cancelado
+450,26,5.0,representante,15/07/2025, CONCLUIDO 
+451,388,3.0,ecommerce,2026-03-01, CONCLUIDO 
+452,28,5.0,Marketplace,2026-03-07, CONCLUIDO 
+453,344,7.0,marketplace,2025-02-24,concluído
+454,299,1.0,representante,22/07/2026, CONCLUIDO 
+455,301,6.0,ecommerce,2026-07-23,Concluído
+456,26,8.0,Marketplace,2025-10-20, CONCLUIDO 
+457,109,2.0,ecommerce,11/09/2025,concluído
+458,489,3.0,Representante,2026-06-10,concluido
+459,252,3.0,ecommerce,07/09/2025, CONCLUIDO 
+460,239,4.0,representante,06/11/2025,concluído
+461,72,7.0,Representante,2026-04-30,Concluído
+462,2,5.0,Representante,09/07/2026,concluído
+463,32,3.0,Representante,2026-10-21,concluido
+464,260,4.0,ecommerce,2025-02-03,concluído
+465,2,2.0,E-commerce,21/09/2025, CONCLUIDO 
+466,348,8.0,,2025-11-29,Concluído
+467,512,5.0,representante,2025-10-29,concluido
+468,382,6.0,ecommerce,2026-06-16,concluído
+469,20,6.0,loja_fisica,2026-11-02,concluído
+470,5,7.0,Loja física,20/12/2025, CONCLUIDO 
+471,8,2.0,representante,05/09/2026,concluido
+472,56,3.0,Representante,27/04/2025, CONCLUIDO 
+473,30,8.0,loja_fisica,16/11/2025,CANCELADO
+474,281,7.0,marketplace,2026-03-21,concluido
+475,452,5.0,representante,2025-09-23,concluído
+476,22,4.0,E-commerce,2025-08-17,concluído
+477,32,1.0,Representante,11/11/2026, CONCLUIDO 
+478,19,1.0,Loja física,2025-09-11,concluido
+479,21,3.0,Loja física,2026-04-18, CONCLUIDO 
+480,337,6.0,representante,02/06/2026,concluído
+481,141,1.0,E-commerce,2025-11-05, CONCLUIDO 
+482,138,2.0,representante,2026-08-10,concluído
+483,9,4.0,Representante,2026-05-19,concluido
+484,266,3.0,ecommerce,2026-08-21, DEVOLVIDO
+485,371,8.0,ecommerce,23/06/2025,Concluído
+486,147,5.0,representante,2026-05-08,concluido
+487,223,1.0,ecommerce,29/10/2025,concluido
+488,7,6.0,Loja física,2026-04-02,Concluído
+489,4,7.0,representante,2025-10-13,concluído
+490,48,3.0,representante,2026-09-18,Concluído
+491,46,1.0,marketplace,2025-12-21, CONCLUIDO 
+492,59,8.0,ecommerce,2025-02-22,concluído
+493,30,1.0,ecommerce,29/01/2026, CONCLUIDO 
+494,140,1.0,marketplace,2025-08-15,concluido
+495,314,7.0,Representante,26/02/2025,Concluído
+496,95,4.0,marketplace,2025-08-03, CONCLUIDO 
+497,69,7.0,representante,10/05/2025,concluído
+498,130,6.0,loja_fisica,24/09/2026,Concluído
+499,12,5.0,E-commerce,2025-04-25,concluído
+500,313,8.0,ecommerce,08/11/2026,Concluído
+501,46,4.0,loja_fisica,17/08/2026,concluido
+502,29,3.0,Loja física,2025-02-01,concluído
+503,13,5.0,marketplace,20/09/2026,Concluído
+504,4,4.0,loja_fisica,2025-02-22,concluído
+505,240,1.0,E-commerce,19/06/2026,concluido
+506,2,5.0,Loja física,2026-07-19,Concluído
+507,40,5.0,representante,03/06/2025,concluido
+508,7,1.0,Representante,15/08/2025,Concluído
+509,74,6.0,Loja física,2026-09-13,concluido
+510,8,,representante,2025-08-19,concluido
+511,241,1.0,Loja online,2026-03-13,concluido
+512,2,1.0,Representante,04/07/2025,concluído
+513,9,6.0,Representante,2026-02-05, CONCLUIDO 
+514,8,4.0,Loja online,2026-11-29, CONCLUIDO 
+515,352,4.0,representante,2026-07-08, CONCLUIDO 
+516,25,6.0,ecommerce,2025-10-01,concluido
+517,87,5.0,Loja online,2025-04-17, CONCLUIDO 
+518,188,1.0,representante,28/01/2025,concluido
+519,8,3.0,Marketplace,24/11/2025,concluído
+520,133,6.0,Representante,17/11/2025,concluido
+521,334,6.0,E-commerce,2026-04-01,concluído
+522,162,,Marketplace,2026-07-15,concluído
+523,10,4.0,loja_fisica,25/09/2026,Concluído
+524,237,2.0,Representante,09/02/2025,concluído
+525,143,4.0,Representante,06/11/2025, CONCLUIDO 
+526,412,6.0,marketplace,2026-11-17,concluido
+527,329,6.0,ecommerce,2026-08-15,Concluído
+528,241,3.0,loja_fisica,23/03/2025,cancelado
+529,67,3.0,Marketplace,02/08/2025,concluído
+530,39,5.0,Marketplace,2026-02-06,concluido
+531,22,7.0,loja_fisica,2026-02-23,Devolvido
+532,63,4.0,Representante,15/02/2026,Concluído
+533,147,3.0,ecommerce,2025-11-18,Concluído
+534,134,8.0,marketplace,2025-09-28, CONCLUIDO 
+535,147,1.0,Marketplace,2025-06-29,concluido
+536,406,1.0,Marketplace,2025-02-21,concluido
+537,201,2.0,Loja física,2026-09-04,Concluído
+538,3,6.0,Marketplace,2026-06-30,concluido
+539,126,4.0,representante,13/10/2025, CONCLUIDO 
+540,167,3.0,ecommerce,2025-01-02, CONCLUIDO 
+541,25,8.0,Marketplace,2025-10-21,concluído
+542,175,,Marketplace,2025-12-22,concluído
+543,14,7.0,loja_fisica,21/11/2025,Cancelado
+544,21,8.0,representante,2026-10-23, CONCLUIDO 
+545,219,8.0,Marketplace,2026-08-06, DEVOLVIDO
+546,105,3.0,E-commerce,08/06/2025,concluido
+547,6,5.0,marketplace,31/07/2026,Concluído
+548,202,3.0,loja_fisica,2026-06-10, CONCLUIDO 
+549,344,4.0,marketplace,14/06/2025,Concluído
+550,128,6.0,E-commerce,27/07/2026,concluído
+551,98,5.0,Representante,2026-10-26,concluido
+552,321,2.0,loja_fisica,2025-05-20,Concluído
+553,111,1.0,E-commerce,2025-09-28,concluido
+554,59,2.0,marketplace,2026-05-17,Concluído
+555,225,1.0,Loja online,08/08/2025,concluído
+556,17,4.0,Loja online,2026-02-11,concluído
+557,466,5.0,ecommerce,2026-05-24, CONCLUIDO 
+558,21,6.0,E-commerce,2026-05-21, CONCLUIDO 
+559,101,1.0,marketplace,2026-06-08,Concluído
+560,28,3.0,E-commerce,25/01/2026,concluido
+561,300,5.0,Marketplace,18/08/2026,concluído
+562,79,4.0,loja_fisica,2026-11-19,Concluído
+563,47,4.0,marketplace,08/06/2025, CONCLUIDO 
+564,453,4.0,Representante,2026-04-27,concluido
+565,112,3.0,representante,26/01/2025,concluído
+566,23,8.0,representante,25/08/2026,concluido
+567,125,1.0,Representante,2026-11-25, CONCLUIDO 
+568,16,5.0,marketplace,2025-05-26,concluído
+569,74,8.0,Marketplace,06/01/2026,concluído
+570,239,4.0,representante,2026-06-03, CONCLUIDO 
+571,2,8.0,E-commerce,2026-06-15, CONCLUIDO 
+572,391,4.0,Representante,26/10/2025, CONCLUIDO 
+573,72,2.0,Loja online,2026-11-17, CONCLUIDO 
+574,411,4.0,Marketplace,2026-01-31,concluido
+575,210,3.0,representante,2026-07-07,Concluído
+576,301,7.0,Loja online,2026-10-07,Concluído
+577,19,7.0,ecommerce,25/11/2025,concluido
+578,465,6.0,marketplace,2025-08-08, CONCLUIDO 
+579,19,4.0,Representante,21/10/2026,Concluído
+580,41,8.0,representante,2025-02-07,concluido
+581,87,2.0,representante,2026-09-25,CANCELADO
+582,393,7.0,Marketplace,2026-06-28, CONCLUIDO 
+583,148,7.0,marketplace,24/07/2026, CONCLUIDO 
+584,392,8.0,Marketplace,31/12/2025,concluido
+585,26,5.0,Representante,06/10/2026,Concluído
+586,41,6.0,ecommerce,02/03/2026,Concluído
+587,85,,loja_fisica,2025-05-29, DEVOLVIDO
+588,282,3.0,representante,2025-05-03,concluído
+589,12,,Marketplace,2026-05-13,Concluído
+590,143,2.0,E-commerce,2026-05-24,concluído
+591,11,1.0,loja_fisica,20/10/2026,concluido
+592,438,3.0,ecommerce,2025-11-09,concluído
+593,77,7.0,Marketplace,2025-04-15,concluído
+594,29,8.0,ecommerce,2026-02-16,concluído
+595,231,7.0,Representante,23/11/2026,Concluído
+596,74,4.0,ecommerce,10/11/2026,concluído
+597,444,8.0,Loja online,2026-04-03, CONCLUIDO 
+598,107,6.0,Representante,30/09/2026,concluido
+599,229,5.0,Representante,2026-11-11, CONCLUIDO 
+600,146,3.0,E-commerce,2026-11-12,concluido
+601,209,4.0,marketplace,2026-11-17,Concluído
+602,3,4.0,representante,29/10/2025, CONCLUIDO 
+603,149,4.0,E-commerce,2026-07-26, CONCLUIDO 
+604,267,6.0,E-commerce,07/10/2025,concluido
+605,134,6.0,E-commerce,2026-11-05,Concluído
+606,72,1.0,Representante,19/03/2025,Concluído
+607,32,2.0,representante,2026-09-07,concluido
+608,158,2.0,marketplace,2026-08-27,concluído
+609,312,5.0,marketplace,2025-11-22, CONCLUIDO 
+610,504,3.0,E-commerce,11/06/2026, CONCLUIDO 
+611,100,5.0,ecommerce,2025-12-12,concluído
+612,116,4.0,Loja física,2025-12-20,concluido
+613,404,4.0,ecommerce,11/07/2025,concluido
+614,205,7.0,Loja online,2026-10-19,concluído
+615,365,7.0,Representante,2026-01-22,Concluído
+616,212,6.0,E-commerce,2026-07-28, CONCLUIDO 
+617,127,8.0,representante,2025-02-15,concluído
+618,392,5.0,Marketplace,2026-11-20,cancelado
+619,20,1.0,loja_fisica,2026-02-14,concluído
+620,377,3.0,ecommerce,2025-10-16, CONCLUIDO 
+621,94,1.0,marketplace,2026-06-15,concluido
+622,9,1.0,E-commerce,2026-06-15,concluido
+623,265,2.0,marketplace,13/08/2025, CONCLUIDO 
+624,357,3.0,Representante,2025-10-09, CONCLUIDO 
+625,434,1.0,Loja online,2025-07-13,concluído
+626,125,8.0,ecommerce,14/07/2026,concluido
+627,166,8.0,representante,2026-03-30,concluído
+628,4,8.0,marketplace,09/02/2026,Concluído
+629,232,7.0,Marketplace,15/10/2026,Concluído
+630,15,7.0,Representante,2026-11-29,concluido
+631,17,7.0,Loja online,11/06/2026,Cancelado
+632,16,5.0,Representante,22/06/2026,Concluído
+633,12,1.0,marketplace,20/07/2026, CONCLUIDO 
+634,83,7.0,Loja online,2025-05-26, CONCLUIDO 
+635,17,8.0,E-commerce,15/09/2025, CONCLUIDO 
+636,467,4.0,representante,28/02/2026,concluido
+637,139,7.0,representante,30/04/2026, CONCLUIDO 
+638,120,2.0,ecommerce,29/10/2026,concluído
+639,118,8.0,Loja online,08/09/2026,concluído
+640,128,6.0,E-commerce,2025-09-03,concluido
+641,98,6.0,marketplace,2026-08-01, CONCLUIDO 
+642,10,5.0,Loja online,2026-01-25,concluído
+643,107,5.0,Representante,2025-06-10,concluido
+644,499,8.0,ecommerce,2026-01-15,concluido
+645,272,7.0,marketplace,2025-06-29,concluído
+646,56,7.0,representante,2026-05-18,concluido
+647,1,7.0,representante,2026-03-27,Devolvido
+648,13,6.0,representante,2025-07-12,concluido
+649,202,6.0,loja_fisica,2025-08-18,concluido
+650,15,2.0,Marketplace,2026-04-20,concluído
+651,215,6.0,loja_fisica,2026-11-04,Concluído
+652,25,7.0,Marketplace,04/11/2026,concluído
+653,7,1.0,representante,2025-01-20, CONCLUIDO 
+654,460,8.0,representante,2026-07-18,Concluído
+655,423,6.0,Loja online,2026-07-24, CONCLUIDO 
+656,8,7.0,representante,2025-04-14,cancelado
+657,71,5.0,ecommerce,26/06/2025,Concluído
+658,452,8.0,E-commerce,2026-08-17, CONCLUIDO 
+659,103,7.0,marketplace,2026-09-13,concluído
+660,206,3.0,E-commerce,20/06/2026, CONCLUIDO 
+661,22,7.0,Loja online,2025-09-12,concluído
+662,26,,E-commerce,2025-09-23, CONCLUIDO 
+663,74,1.0,E-commerce,2026-06-10,concluido
+664,119,8.0,Loja física,2026-07-24,concluído
+665,318,2.0,Marketplace,30/07/2026, CONCLUIDO 
+666,413,5.0,loja_fisica,06/05/2025,concluído
+667,80,8.0,ecommerce,19/05/2025,CANCELADO
+668,460,4.0,representante,2026-07-17, CONCLUIDO 
+669,103,6.0,Representante,2026-07-04,Concluído
+670,264,6.0,representante,05/06/2026,Concluído
+671,42,1.0,ecommerce,2025-03-02, CONCLUIDO 
+672,39,7.0,ecommerce,2025-12-11, CONCLUIDO 
+673,338,2.0,Representante,2025-12-29, CONCLUIDO 
+674,386,6.0,Loja online,15/05/2025,Concluído
+675,448,5.0,ecommerce,26/11/2025,concluido
+676,376,6.0,E-commerce,06/06/2025,concluído
+677,224,6.0,Loja online,2025-12-13,concluido
+678,53,8.0,E-commerce,2025-09-24,concluido
+679,436,3.0,E-commerce,2026-11-07,Concluído
+680,61,3.0,ecommerce,2026-04-17,concluido
+681,11,7.0,E-commerce,31/10/2025,Concluído
+682,152,4.0,representante,31/07/2025, CONCLUIDO 
+683,56,3.0,Representante,2026-03-09,Concluído
+684,23,2.0,representante,15/03/2026,concluido
+685,382,1.0,Representante,04/02/2025,concluído
+686,9,4.0,representante,2025-11-20,Concluído
+687,215,5.0,Loja física,2026-01-08,Concluído
+688,231,1.0,Loja física,2025-11-08,cancelado
+689,113,4.0,ecommerce,03/03/2026, CONCLUIDO 
+690,449,5.0,loja_fisica,19/09/2026,concluido
+691,18,4.0,Representante,2025-09-16,concluido
+692,446,5.0,ecommerce,2025-05-25,concluido
+693,27,8.0,Representante,2025-09-06, CONCLUIDO 
+694,293,5.0,representante,2026-06-18,concluído
+695,435,6.0,Marketplace,2026-09-05,Concluído
+696,157,3.0,E-commerce,2025-07-24,concluido
+697,86,6.0,representante,2025-10-20, CONCLUIDO 
+698,36,7.0,ecommerce,02/11/2026,devolvido
+699,115,6.0,Marketplace,2026-05-22,concluído
+700,7,2.0,Representante,2026-01-27,Concluído
+701,26,7.0,marketplace,15/11/2026, CONCLUIDO 
+702,411,7.0,E-commerce,19/04/2026,concluido
+703,508,1.0,Loja online,2026-04-24,Concluído
+704,24,4.0,Representante,2025-11-18, CONCLUIDO 
+705,35,6.0,Representante,05/12/2025, CONCLUIDO 
+706,273,7.0,E-commerce,2025-10-05,Concluído
+707,386,2.0,Loja online,25/03/2026,concluido
+708,498,3.0,Marketplace,2026-09-23,concluido
+709,208,4.0,Representante,01/05/2026,devolvido
+710,48,7.0,ecommerce,2025-01-16,concluido
+711,284,8.0,marketplace,2026-04-29, CONCLUIDO 
+712,95,7.0,Representante,10/11/2026,concluído
+713,259,5.0,Marketplace,2026-07-20,Concluído
+714,469,7.0,marketplace,2026-04-02,concluido
+715,357,6.0,loja_fisica,19/09/2025,concluido
+716,28,3.0,representante,2026-03-17,concluido
+717,138,3.0,representante,2026-08-17, CONCLUIDO 
+718,9,5.0,loja_fisica,2026-04-17,concluído
+719,134,8.0,Representante,27/09/2026,concluido
+720,262,6.0,marketplace,2026-08-12,Concluído
+721,28,2.0,ecommerce,2026-11-05, CONCLUIDO 
+722,5,3.0,Marketplace,16/12/2025, CONCLUIDO 
+723,11,4.0,representante,2026-02-07,Cancelado
+724,290,7.0,ecommerce,16/07/2026, CONCLUIDO 
+725,27,1.0,Representante,2025-03-02, CONCLUIDO 
+726,11,4.0,Representante,29/10/2026,concluído
+727,333,3.0,Marketplace,2026-07-02,Concluído
+728,478,8.0,E-commerce,2026-07-22, CONCLUIDO 
+729,394,6.0,representante,26/01/2025,Concluído
+730,172,6.0,Loja física,25/07/2026, CONCLUIDO 
+731,177,2.0,loja_fisica,2026-11-14,Concluído
+732,34,1.0,ecommerce,30/11/2026,concluído
+733,299,5.0,Loja online,18/03/2025,concluído
+734,127,3.0,E-commerce,05/07/2025,Concluído
+735,121,2.0,marketplace,2025-12-06,concluido
+736,507,3.0,Representante,12/03/2026, CONCLUIDO 
+737,56,7.0,Representante,05/07/2026, CONCLUIDO 
+738,375,6.0,E-commerce,2025-07-08,concluído
+739,448,4.0,Representante,21/06/2026, CONCLUIDO 
+740,10,7.0,representante,27/01/2026, CONCLUIDO 
+741,212,3.0,Loja física,02/07/2026,Concluído
+742,98,2.0,E-commerce,2026-04-19,concluído
+743,116,7.0,Marketplace,04/03/2025,concluído
+744,267,3.0,representante,2025-04-02, CONCLUIDO 
+745,14,7.0,loja_fisica,12/11/2025, CONCLUIDO 
+746,294,6.0,marketplace,2025-09-26,concluído
+747,321,2.0,Representante,2026-11-16, CONCLUIDO 
+748,120,3.0,Loja online,2025-04-07, CONCLUIDO 
+749,7,3.0,representante,10/09/2025,Concluído
+750,12,2.0,representante,2025-04-20,Concluído
+751,148,4.0,representante,2026-05-26,concluido
+752,127,1.0,Marketplace,10/02/2026, DEVOLVIDO
+753,9,1.0,E-commerce,2026-01-22,concluído
+754,19,8.0,representante,2025-10-10, CONCLUIDO 
+755,123,6.0,Loja física,14/01/2025, CONCLUIDO 
+756,460,4.0,representante,24/09/2025,Concluído
+757,45,3.0,ecommerce,24/03/2026,concluido
+758,417,3.0,Marketplace,2026-04-07,Concluído
+759,18,8.0,loja_fisica,2026-06-28,concluído
+760,223,5.0,representante,2025-12-01,Concluído
+761,137,4.0,Marketplace,01/06/2026,concluido
+762,519,8.0,loja_fisica,20/08/2026, CONCLUIDO 
+763,120,6.0,representante,06/11/2025,Concluído
+764,121,5.0,E-commerce,2026-01-22,concluido
+765,94,6.0,marketplace,12/06/2026,Concluído
+766,58,8.0,Loja física,2026-06-08, CONCLUIDO 
+767,29,6.0,ecommerce,2026-07-17,concluído
+768,68,3.0,Loja física,10/09/2026,Concluído
+769,163,7.0,Representante,18/05/2025,concluído
+770,197,2.0,Loja online,10/06/2025,Concluído
+771,265,5.0,ecommerce,06/08/2025,Concluído
+772,1,6.0,Marketplace,2025-05-01, CONCLUIDO 
+773,48,7.0,representante,2025-12-04,Concluído
+774,34,7.0,representante,12/05/2025,concluido
+775,142,6.0,representante,2025-01-12,Concluído
+776,174,5.0,ecommerce,2025-07-04, DEVOLVIDO
+777,461,4.0,ecommerce,2025-08-02,Concluído
+778,39,8.0,Representante,2026-07-07,Concluído
+779,87,2.0,representante,21/12/2025,Concluído
+780,307,7.0,Loja física,2026-03-18,devolvido
+781,158,6.0,ecommerce,2026-08-06, CONCLUIDO 
+782,61,4.0,loja_fisica,2025-03-31,Concluído
+783,386,1.0,E-commerce,04/06/2026,Concluído
+784,63,7.0,E-commerce,21/04/2025,concluido
+785,4,5.0,Loja física,2025-11-27, CONCLUIDO 
+786,5,4.0,representante,2025-04-25,concluído
+787,170,2.0,E-commerce,2025-11-21, CONCLUIDO 
+788,71,1.0,Marketplace,2025-02-27,devolvido
+789,397,2.0,E-commerce,2025-09-01,Concluído
+790,369,4.0,ecommerce,2025-01-21, CONCLUIDO 
+791,221,8.0,loja_fisica,2026-04-29, CONCLUIDO 
+792,141,2.0,Loja física,08/02/2026,concluído
+793,103,4.0,Representante,13/11/2025, CONCLUIDO 
+794,297,7.0,ecommerce,18/03/2025,concluído
+795,257,8.0,Marketplace,2026-11-18, CONCLUIDO 
+796,359,4.0,Loja online,07/03/2025,Concluído
+797,95,8.0,ecommerce,2025-11-20,CANCELADO
+798,20,6.0,marketplace,30/11/2026,Concluído
+799,51,,Marketplace,2025-04-15, CONCLUIDO 
+800,458,2.0,loja_fisica,2026-06-29,concluído
+801,58,1.0,E-commerce,10/11/2025,concluido
+802,22,8.0,Loja online,2025-09-14,concluido
+803,17,5.0,Loja online,11/10/2025,concluido
+804,2,6.0,ecommerce,2026-11-21,concluido
+805,323,5.0,marketplace,2025-05-26, CONCLUIDO 
+806,103,8.0,representante,2025-08-21,Concluído
+807,404,3.0,E-commerce,2025-12-03,Concluído
+808,44,4.0,representante,15/05/2026,Concluído
+809,30,4.0,marketplace,2025-10-05,concluido
+810,21,6.0,Representante,23/06/2025,Concluído
+811,498,8.0,E-commerce,2025-01-26,Concluído
+812,379,2.0,marketplace,07/10/2025,Concluído
+813,173,3.0,ecommerce,2025-11-03,concluido
+814,25,1.0,Loja física,20/11/2025,concluído
+815,502,7.0,Loja online,2026-09-10, CONCLUIDO 
+816,423,4.0,marketplace,2026-01-27,concluído
+817,21,8.0,Loja física,2026-11-30, CONCLUIDO 
+818,227,4.0,Representante,27/10/2026,concluído
+819,22,6.0,E-commerce,01/10/2026, CONCLUIDO 
+820,77,6.0,Loja física,2026-05-23,concluido
+821,82,3.0,E-commerce,12/03/2025,Concluído
+822,276,8.0,Marketplace,2026-08-13,cancelado
+823,214,3.0,representante,12/02/2026, CONCLUIDO 
+824,211,7.0,loja_fisica,2025-08-10,concluido
+825,108,2.0,Representante,2026-10-26,concluido
+826,49,7.0,,2025-06-30, CONCLUIDO 
+827,286,4.0,,2025-06-16, CONCLUIDO 
+828,135,2.0,Loja online,28/01/2025, CONCLUIDO 
+829,106,6.0,E-commerce,24/05/2026, CONCLUIDO 
+830,324,4.0,ecommerce,2025-10-05,concluido
+831,100,6.0,representante,2026-10-12, CONCLUIDO 
+832,1,5.0,representante,2025-03-21,concluido
+833,132,4.0,Representante,01/05/2025, CONCLUIDO 
+834,309,3.0,Representante,2026-07-11,concluido
+835,17,3.0,Marketplace,2025-10-23,concluído
+836,99,7.0,Loja física,2025-12-16,Concluído
+837,117,3.0,E-commerce,2026-11-04,concluído
+838,16,5.0,Marketplace,2026-09-01, CONCLUIDO 
+839,123,4.0,Loja física,2025-12-09,concluído
+840,50,6.0,E-commerce,14/09/2025,cancelado
+841,449,,Loja online,21/04/2025, CONCLUIDO 
+842,103,8.0,Marketplace,2025-10-15,concluido
+843,501,6.0,E-commerce,2025-08-24, CONCLUIDO 
+844,285,4.0,E-commerce,12/04/2025, CONCLUIDO 
+845,137,4.0,ecommerce,2025-04-14,Concluído
+846,39,3.0,E-commerce,2026-11-10, CONCLUIDO 
+847,7,4.0,Marketplace,2026-07-02, CONCLUIDO 
+848,24,7.0,E-commerce,25/04/2025,concluido
+849,365,2.0,loja_fisica,2025-04-13,concluído
+850,88,5.0,Loja online,30/11/2025,Concluído
+851,408,8.0,Representante,07/01/2026, CONCLUIDO 
+852,405,2.0,ecommerce,2026-03-25, CONCLUIDO 
+853,114,8.0,Marketplace,26/01/2026,Concluído
+854,75,7.0,E-commerce,2025-06-26,concluído
+855,506,5.0,marketplace,07/05/2026,CANCELADO
+856,22,8.0,marketplace,24/07/2026,Concluído
+857,8,1.0,ecommerce,12/09/2026,concluído
+858,7,3.0,E-commerce,2026-04-18,Concluído
+859,477,3.0,Marketplace,28/10/2026,concluído
+860,129,3.0,Loja online,18/03/2025,concluido
+861,26,7.0,loja_fisica,2025-12-29,concluído
+862,17,7.0,Loja física,26/10/2026, CONCLUIDO 
+863,2,8.0,marketplace,2025-02-27, CONCLUIDO 
+864,16,3.0,loja_fisica,06/09/2025, CONCLUIDO 
+865,28,6.0,representante,2026-11-03, CONCLUIDO 
+866,93,7.0,Representante,2026-03-24,Concluído
+867,314,5.0,marketplace,2026-11-13,concluído
+868,103,2.0,representante,2025-06-19,concluido
+869,256,8.0,representante,2025-12-09,concluído
+870,152,2.0,Marketplace,2026-07-06, CONCLUIDO 
+871,460,7.0,ecommerce,2026-11-13,Devolvido
+872,6,4.0,Loja online,2026-08-01,Concluído
+873,53,7.0,Loja online,2025-09-11, CONCLUIDO 
+874,382,1.0,ecommerce,2025-09-21,concluído
+875,10,6.0,Marketplace,2026-11-23,cancelado
+876,275,7.0,Representante,2025-02-06,concluído
+877,107,1.0,Loja online,08/02/2026,concluido
+878,22,2.0,Representante,07/03/2026,concluído
+879,86,1.0,E-commerce,29/03/2026,concluído
+880,21,6.0,E-commerce,30/03/2026,Concluído
+881,54,6.0,marketplace,2025-09-24,concluido
+882,118,2.0,E-commerce,2026-02-12,cancelado
+883,329,3.0,Representante,08/12/2025,Concluído
+884,50,5.0,Loja online,31/10/2026,Concluído
+885,295,4.0,E-commerce,2025-05-21,concluído
+886,122,3.0,E-commerce,2025-01-04, CONCLUIDO 
+887,189,6.0,representante,2026-01-05, CONCLUIDO 
+888,427,5.0,Representante,2026-05-14,concluido
+889,8,7.0,Representante,22/09/2025,concluído
+890,7,5.0,Loja online,2026-10-06,Concluído
+891,413,6.0,ecommerce,10/06/2026, CONCLUIDO 
+892,305,3.0,ecommerce,2026-10-24,concluído
+893,61,3.0,representante,14/02/2025,concluido
+894,296,2.0,marketplace,08/11/2025,concluido
+895,12,8.0,representante,2026-05-06,concluido
+896,443,8.0,Representante,2025-03-20,concluido
+897,334,4.0,Loja online,11/01/2025,concluido
+898,359,1.0,representante,2025-08-22,concluído
+899,355,4.0,Loja online,2025-11-23,concluído
+900,10,2.0,Representante,07/04/2025,concluído
+901,384,6.0,E-commerce,2026-05-15,concluído
+902,128,5.0,loja_fisica,12/07/2026,concluído
+903,374,2.0,Marketplace,26/12/2025,Concluído
+904,461,3.0,E-commerce,2026-07-22,concluído
+905,10,4.0,Representante,2025-03-10,Concluído
+906,82,3.0,Representante,04/02/2026,Concluído
+907,146,1.0,Representante,2026-06-03,devolvido
+908,422,8.0,ecommerce,2026-05-18,concluído
+909,109,3.0,representante,2026-11-08,Concluído
+910,480,4.0,Representante,2025-10-10,concluido
+911,121,6.0,ecommerce,2026-11-18, CONCLUIDO 
+912,8,,E-commerce,09/10/2025,concluído
+913,135,3.0,marketplace,23/03/2026,concluído
+914,267,7.0,E-commerce,02/07/2026,concluído
+915,24,7.0,Loja física,2026-05-22,Concluído
+916,92,3.0,Loja online,14/12/2025, CONCLUIDO 
+917,356,5.0,E-commerce,30/09/2026, CONCLUIDO 
+918,41,5.0,Representante,09/10/2025,Concluído
+919,72,1.0,Representante,13/11/2025,concluído
+920,425,3.0,marketplace,2025-07-04,Cancelado
+921,114,4.0,Loja online,2025-07-10,concluído
+922,307,8.0,marketplace,23/11/2026,concluido
+923,7,1.0,Representante,2026-04-08,Concluído
+924,253,5.0,ecommerce,2026-02-20,concluído
+925,483,3.0,Representante,2026-08-11,concluído
+926,446,5.0,ecommerce,2025-07-24,concluido
+927,107,7.0,representante,2025-02-15,concluído
+928,103,3.0,Representante,2026-09-10,Concluído
+929,374,7.0,E-commerce,31/05/2026,concluido
+930,490,8.0,Marketplace,2026-03-13,concluido
+931,16,2.0,Loja online,2026-05-02, CONCLUIDO 
+932,293,6.0,representante,2025-09-26,concluído
+933,177,1.0,marketplace,10/03/2026,Concluído
+934,12,3.0,representante,2026-09-18,Concluído
+935,24,8.0,representante,2026-02-21,concluido
+936,13,1.0,Representante,14/09/2026, CONCLUIDO 
+937,511,8.0,ecommerce,2026-01-10,concluido
+938,8,8.0,E-commerce,2026-09-12, CONCLUIDO 
+939,81,2.0,E-commerce,2026-11-15,Concluído
+940,111,4.0,representante,03/07/2025, CONCLUIDO 
+941,108,1.0,loja_fisica,2025-05-26,Concluído
+942,112,4.0,marketplace,2026-05-17,concluido
+943,509,8.0,representante,2025-08-07, CONCLUIDO 
+944,514,1.0,Loja online,2025-05-21,concluído
+945,330,7.0,Representante,01/04/2025,Cancelado
+946,329,7.0,Loja online,15/08/2026,Concluído
+947,150,,Loja online,2025-10-14, DEVOLVIDO
+948,69,2.0,ecommerce,09/11/2026,devolvido
+949,40,7.0,marketplace,26/05/2026,Concluído
+950,5,2.0,Marketplace,2025-07-25,Concluído
+951,306,6.0,loja_fisica,31/12/2025, CONCLUIDO 
+952,9,2.0,Loja física,2025-11-02,Concluído
+953,78,5.0,ecommerce,10/04/2026, CONCLUIDO 
+954,233,6.0,Loja física,2025-05-26, CONCLUIDO 
+955,35,7.0,ecommerce,2026-06-12,Concluído
+956,81,4.0,marketplace,2025-06-09,concluído
+957,6,6.0,Loja online,2025-04-15, CONCLUIDO 
+958,122,,ecommerce,2026-03-25,concluído
+959,7,8.0,marketplace,2025-07-28, CONCLUIDO 
+960,329,8.0,Loja física,06/09/2026,concluído
+961,48,5.0,Loja física,2026-05-02, CONCLUIDO 
+962,27,1.0,E-commerce,2026-01-03,concluído
+963,142,1.0,representante,2026-05-18,concluido
+964,238,4.0,Representante,2025-09-17, CONCLUIDO 
+965,25,3.0,E-commerce,2026-08-24,Concluído
+966,446,3.0,Representante,24/10/2026, CONCLUIDO 
+967,4,5.0,,2025-12-02,concluído
+968,150,3.0,marketplace,2026-11-30,concluído
+969,262,4.0,marketplace,2026-05-18,concluido
+970,19,6.0,marketplace,2026-03-24,concluido
+971,58,4.0,representante,03/11/2026,concluído
+972,83,3.0,E-commerce,23/07/2026,concluido
+973,152,,Representante,2025-09-02,concluido
+974,31,4.0,loja_fisica,19/03/2026,Concluído
+975,236,8.0,Loja online,2025-05-14, CONCLUIDO 
+976,338,5.0,Loja online,2025-06-04,concluído
+977,20,8.0,Loja online,30/03/2026,Concluído
+978,140,,Representante,01/09/2025, CONCLUIDO 
+979,3,4.0,representante,2026-10-19,concluido
+980,450,1.0,representante,2025-11-25,cancelado
+981,2,1.0,ecommerce,29/11/2026, CONCLUIDO 
+982,157,3.0,representante,09/06/2026,Cancelado
+983,163,8.0,marketplace,11/02/2026, CONCLUIDO 
+984,108,8.0,marketplace,18/08/2025, CONCLUIDO 
+985,250,1.0,representante,18/05/2026,concluído
+986,109,3.0,ecommerce,2026-04-26,concluído
+987,111,6.0,Marketplace,2026-09-04,concluido
+988,398,6.0,Marketplace,2026-10-02,Concluído
+989,40,5.0,ecommerce,2026-06-23,concluído
+990,20,1.0,ecommerce,05/07/2026,Concluído
+991,504,2.0,Representante,14/07/2025,concluído
+992,142,8.0,Representante,16/04/2026,concluido
+993,10,1.0,Marketplace,2025-12-22,concluído
+994,170,4.0,Representante,06/12/2025,Concluído
+995,86,3.0,representante,2026-01-17, CONCLUIDO 
+996,48,4.0,Loja física,22/04/2026, CONCLUIDO 
+997,311,2.0,E-commerce,19/02/2026,concluído
+998,124,,ecommerce,21/11/2025,concluído
+999,90,,Representante,2026-05-26,concluido
+1000,17,3.0,loja_fisica,18/11/2025,Concluído
+1001,15,2.0,representante,07/05/2025,concluído
+1002,145,1.0,,2026-04-28, CONCLUIDO 
+1003,88,3.0,Representante,2026-11-07,concluído
+1004,30,2.0,marketplace,2026-04-08,concluido
+1005,18,8.0,Loja física,2025-02-27, CONCLUIDO 
+1006,32,5.0,Loja online,31/03/2026,concluído
+1007,1,1.0,ecommerce,09/09/2025,cancelado
+1008,14,4.0,Loja online,2026-10-21,concluído
+1009,9,1.0,loja_fisica,26/02/2026,concluido
+1010,306,8.0,Representante,2025-07-09,concluído
+1011,407,3.0,E-commerce,11/01/2025,Concluído
+1012,4,8.0,E-commerce,2025-05-05,concluído
+1013,3,6.0,Representante,11/11/2026,concluido
+1014,120,7.0,representante,2026-04-29,concluido
+1015,45,4.0,Loja física,2026-02-17, CONCLUIDO 
+1016,1,1.0,Representante,03/09/2026,Concluído
+1017,107,1.0,Loja online,2025-08-11,concluido
+1018,115,4.0,Loja física,23/06/2025,Concluído
+1019,64,8.0,ecommerce,12/07/2025, CONCLUIDO 
+1020,79,5.0,Marketplace,20/01/2025,Concluído
+1021,3,3.0,Loja física,2026-09-24,concluído
+1022,12,,Representante,18/12/2025,Concluído
+1023,24,3.0,Representante,16/07/2026,Concluído
+1024,217,3.0,representante,2026-05-02, CONCLUIDO 
+1025,3,1.0,ecommerce,2026-11-14,cancelado
+1026,144,6.0,ecommerce,21/10/2025, CONCLUIDO 
+1027,5,4.0,Marketplace,09/08/2025,concluido
+1028,349,8.0,marketplace,2026-07-20,cancelado
+1029,219,1.0,Loja física,2025-08-25, CONCLUIDO 
+1030,381,8.0,loja_fisica,26/06/2026,concluído
+1031,128,5.0,representante,2026-11-01,concluído
+1032,455,8.0,E-commerce,2026-11-10,concluído
+1033,205,8.0,Loja online,02/07/2026, CONCLUIDO 
+1034,143,3.0,ecommerce,08/08/2026,Concluído
+1035,210,1.0,,2025-03-27,concluído
+1036,22,7.0,E-commerce,21/05/2025,Concluído
+1037,266,7.0,Representante,26/02/2026,concluido
+1038,27,5.0,representante,17/11/2026,concluido
+1039,126,3.0,Loja física,2025-07-23,concluido
+1040,24,1.0,representante,2025-02-13, CONCLUIDO 
+1041,24,8.0,Loja online,25/10/2026,Concluído
+1042,415,8.0,Marketplace,19/07/2025,Concluído
+1043,101,5.0,Loja online,19/10/2026,concluido
+1044,148,4.0,ecommerce,2026-05-20,concluído
+1045,146,3.0,E-commerce,06/01/2026,concluído
+1046,366,4.0,representante,2026-01-17, CONCLUIDO 
+1047,131,6.0,Loja online,16/11/2026,concluído
+1048,346,8.0,Loja física,2025-05-24,concluído
+1049,2,7.0,representante,2026-02-04, CONCLUIDO 
+1050,5,8.0,E-commerce,2026-01-07,concluido
+1051,440,4.0,ecommerce,2026-10-02, CONCLUIDO 
+1052,27,6.0,Marketplace,2026-09-11,concluido
+1053,448,7.0,ecommerce,2025-12-06,concluído
+1054,325,4.0,ecommerce,10/08/2026, CONCLUIDO 
+1055,83,3.0,Loja online,2026-10-08,Concluído
+1056,90,2.0,ecommerce,2026-11-15, CONCLUIDO 
+1057,221,3.0,loja_fisica,2025-11-05,Concluído
+1058,403,1.0,E-commerce,22/03/2026,concluído
+1059,502,5.0,,01/07/2026,concluido
+1060,272,2.0,Loja online,2026-06-11,concluido
+1061,16,3.0,,25/03/2026,Concluído
+1062,35,1.0,ecommerce,2025-03-04,Concluído
+1063,130,1.0,loja_fisica,24/08/2026,Concluído
+1064,79,8.0,Marketplace,2025-01-18,Concluído
+1065,239,6.0,Marketplace,2025-08-11, CONCLUIDO 
+1066,84,8.0,representante,07/02/2026,concluído
+1067,267,1.0,Loja física,2026-04-07,concluido
+1068,32,6.0,Marketplace,27/06/2026,concluído
+1069,6,7.0,Marketplace,2025-05-20, CONCLUIDO 
+1070,147,6.0,loja_fisica,2025-12-18,concluido
+1071,15,6.0,loja_fisica,2026-04-22, CONCLUIDO 
+1072,46,1.0,representante,2025-12-24,concluído
+1073,456,1.0,ecommerce,2026-04-17,concluído
+1074,499,2.0,E-commerce,2026-11-15,Devolvido
+1075,3,3.0,Representante,2025-08-02, CONCLUIDO 
+1076,329,1.0,Loja online,2025-07-06,concluído
+1077,24,,loja_fisica,2025-10-21,Concluído
+1078,60,4.0,ecommerce,18/11/2026, CONCLUIDO 
+1079,500,5.0,marketplace,04/10/2025, CONCLUIDO 
+1080,35,7.0,Loja física,18/11/2026,Concluído
+1081,16,5.0,Representante,18/04/2026,concluído
+1082,11,8.0,representante,12/03/2026,Devolvido
+1083,519,7.0,loja_fisica,11/01/2025,CANCELADO
+1084,5,2.0,representante,2026-02-05, CONCLUIDO 
+1085,359,1.0,Marketplace,12/06/2025,concluído
+1086,15,4.0,marketplace,05/02/2025, CONCLUIDO 
+1087,426,5.0,Representante,2026-09-16,concluido
+1088,427,3.0,Representante,2026-10-09,Concluído
+1089,88,2.0,ecommerce,2025-06-06,Concluído
+1090,218,,representante,2026-06-09,Concluído
+1091,236,1.0,Loja online,2025-02-04,concluido
+1092,301,4.0,ecommerce,13/02/2026,Concluído
+1093,49,2.0,E-commerce,05/05/2026,Concluído
+1094,20,3.0,Loja física,2026-09-18,Concluído
+1095,165,,Loja física,2026-04-24,Concluído
+1096,137,8.0,Representante,03/02/2025,Devolvido
+1097,97,6.0,E-commerce,2025-06-02, CONCLUIDO 
+1098,13,6.0,representante,2025-11-13, CONCLUIDO 
+1099,1,6.0,ecommerce,2026-09-13, CONCLUIDO 
+1100,11,8.0,ecommerce,2026-06-13,concluído
+1101,343,5.0,representante,2025-08-03,concluido
+1102,146,6.0,marketplace,2026-09-27,devolvido
+1103,132,2.0,E-commerce,01/08/2026,Concluído
+1104,180,1.0,marketplace,2025-10-16,concluido
+1105,257,1.0,Loja online,2025-11-27, CONCLUIDO 
+1106,17,6.0,E-commerce,24/02/2026,concluído
+1107,415,1.0,Loja online,18/10/2026,Concluído
+1108,333,2.0,marketplace,2025-08-10,concluido
+1109,146,2.0,loja_fisica,2025-07-16,Devolvido
+1110,59,1.0,Representante,2026-04-14, CONCLUIDO 
+1111,495,5.0,Representante,25/04/2026,concluído
+1112,519,1.0,Loja online,2025-05-10,Concluído
+1113,133,1.0,E-commerce,2026-06-02, CONCLUIDO 
+1114,1,6.0,representante,2026-10-08,concluído
+1115,471,7.0,Loja online,31/12/2025,concluido
+1116,1,5.0,ecommerce,2026-04-09,cancelado
+1117,102,4.0,Loja física,2026-10-21,concluido
+1118,38,5.0,representante,2025-12-17, DEVOLVIDO
+1119,95,2.0,Loja física,2025-07-22,concluído
+1120,88,1.0,E-commerce,2026-09-21,Concluído
+1121,109,7.0,loja_fisica,2026-03-10,concluido
+1122,247,2.0,Loja online,20/07/2026, CONCLUIDO 
+1123,337,1.0,ecommerce,06/08/2025,concluído
+1124,4,4.0,loja_fisica,2026-04-29,concluido
+1125,28,1.0,representante,2025-08-25,Concluído
+1126,316,1.0,representante,2026-06-24, CONCLUIDO 
+1127,331,7.0,Representante,2026-08-28,Devolvido
+1128,123,5.0,E-commerce,29/01/2026,concluido
+1129,300,8.0,marketplace,30/01/2025, CONCLUIDO 
+1130,28,3.0,Loja online,01/09/2025,concluído
+1131,2,7.0,ecommerce,2025-03-12,concluído
+1132,159,4.0,representante,2026-09-06,CANCELADO
+1133,44,2.0,E-commerce,2026-02-24, CONCLUIDO 
+1134,131,1.0,representante,18/01/2026,concluido
+1135,2,4.0,representante,22/04/2025, CONCLUIDO 
+1136,345,5.0,representante,08/08/2026,concluido
+1137,224,6.0,Representante,03/07/2025,Concluído
+1138,471,8.0,E-commerce,2025-05-19,concluido
+1139,427,6.0,marketplace,2026-11-14,Concluído
+1140,429,6.0,Loja online,2025-06-17,concluido
+1141,459,1.0,marketplace,06/01/2026,concluído
+1142,185,3.0,Loja online,26/09/2025,concluido
+1143,118,3.0,Loja online,30/01/2025,devolvido
+1144,49,8.0,loja_fisica,10/10/2025,concluído
+1145,22,3.0,Representante,2025-10-06,concluído
+1146,436,6.0,Representante,2026-01-12,concluido
+1147,139,7.0,ecommerce,2025-10-18, CONCLUIDO 
+1148,279,4.0,Loja online,2026-06-20,concluído
+1149,10,8.0,representante,2025-02-20,Concluído
+1150,120,5.0,E-commerce,2026-11-20,concluído
+1151,272,6.0,marketplace,26/10/2025,Cancelado
+1152,105,7.0,marketplace,17/07/2025,concluido
+1153,269,6.0,marketplace,12/09/2025,concluido
+1154,496,8.0,E-commerce,2026-11-09, CONCLUIDO 
+1155,7,5.0,Loja online,07/09/2026,Concluído
+1156,132,7.0,Loja online,2026-07-01, CONCLUIDO 
+1157,218,8.0,E-commerce,2025-10-24,Cancelado
+1158,29,4.0,E-commerce,2025-03-28,Concluído
+1159,328,7.0,ecommerce,24/01/2025, CONCLUIDO 
+1160,390,7.0,E-commerce,15/05/2025,concluido
+1161,116,5.0,Marketplace,2025-09-28,concluído
+1162,299,1.0,Loja online,17/09/2025,concluído
+1163,60,,representante,2026-07-30,concluído
+1164,48,8.0,marketplace,02/07/2025,Concluído
+1165,480,7.0,Representante,2025-06-04, CONCLUIDO 
+1166,419,,representante,06/01/2026, CONCLUIDO 
+1167,390,5.0,E-commerce,2026-02-06,Concluído
+1168,266,1.0,E-commerce,23/06/2026,Concluído
+1169,42,5.0,ecommerce,11/03/2025, CONCLUIDO 
+1170,88,1.0,Representante,10/06/2026,concluído
+1171,82,8.0,representante,2026-05-16, DEVOLVIDO
+1172,25,8.0,representante,09/03/2025,Concluído
+1173,12,7.0,E-commerce,30/04/2026,concluído
+1174,504,4.0,Representante,07/07/2026,concluido
+1175,225,2.0,representante,04/09/2025, CONCLUIDO 
+1176,404,8.0,E-commerce,18/12/2025, CONCLUIDO 
+1177,58,5.0,representante,2025-12-14, CONCLUIDO 
+1178,149,8.0,ecommerce,2026-05-07,concluído
+1179,18,1.0,E-commerce,21/03/2026,concluido
+1180,103,5.0,Loja online,31/01/2025, DEVOLVIDO
+1181,147,8.0,ecommerce,2025-01-15,concluído
+1182,100,6.0,Representante,2025-06-20,devolvido
+1183,311,5.0,ecommerce,2025-11-05, CONCLUIDO 
+1184,515,7.0,Representante,2026-08-20,concluído
+1185,420,2.0,E-commerce,2025-08-27,concluído
+1186,99,2.0,representante,2025-09-24, CONCLUIDO 
+1187,250,7.0,representante,2026-04-09,concluído
+1188,15,3.0,E-commerce,2026-03-03, CONCLUIDO 
+1189,344,2.0,Representante,2025-03-30,concluído
+1190,269,5.0,Loja online,10/02/2025,Concluído
+1191,137,6.0,Loja online,2026-09-25, CONCLUIDO 
+1192,72,3.0,representante,2025-07-16,Concluído
+1193,99,5.0,representante,2026-02-02, CONCLUIDO 
+1194,397,3.0,E-commerce,2026-01-24,Concluído
+1195,152,7.0,Representante,2025-05-17,Concluído
+1196,490,,Loja online,2026-01-04, CONCLUIDO 
+1197,51,2.0,loja_fisica,2025-08-22, CONCLUIDO 
+1198,501,6.0,ecommerce,08/09/2026, CONCLUIDO 
+1199,114,5.0,Marketplace,2025-12-04,concluido
+1200,157,4.0,E-commerce,16/09/2026,CANCELADO
+1201,488,,Marketplace,2026-04-06,Concluído
+1202,24,2.0,marketplace,2025-05-10,concluído
+1203,86,6.0,Marketplace,2025-12-12, CONCLUIDO 
+1204,118,1.0,Loja online,2025-01-13,cancelado
+1205,31,8.0,loja_fisica,2026-08-01,concluído
+1206,39,6.0,representante,2026-07-03,concluido
+1207,470,6.0,ecommerce,2025-10-05,concluido
+1208,512,3.0,Representante,2025-01-10,devolvido
+1209,25,3.0,Loja online,24/11/2026,concluido
+1210,119,8.0,E-commerce,2026-07-09,concluído
+1211,269,3.0,Marketplace,09/03/2026,devolvido
+1212,164,5.0,Loja física,30/09/2026,devolvido
+1213,255,3.0,ecommerce,2026-04-29,concluído
+1214,301,4.0,Representante,2026-04-03,Concluído
+1215,288,2.0,Loja online,2025-01-30,Concluído
+1216,10,2.0,Representante,15/09/2026,concluído
+1217,290,2.0,Representante,2026-07-16,concluido
+1218,388,3.0,Loja online,2026-09-08,concluido
+1219,442,5.0,ecommerce,2026-10-14,concluído
+1220,127,3.0,Loja física,2026-09-08,concluído
+1221,391,7.0,ecommerce,23/04/2026, CONCLUIDO 
+1222,91,2.0,ecommerce,2025-03-23,concluído
+1223,174,2.0,ecommerce,2026-11-06,concluido
+1224,139,5.0,representante,2025-01-10,concluido
+1225,74,8.0,Loja física,2025-12-20,concluído
+1226,214,2.0,Loja online,02/06/2025,CANCELADO
+1227,25,8.0,marketplace,2026-02-19, CONCLUIDO 
+1228,9,2.0,ecommerce,2026-11-14,Concluído
+1229,319,7.0,Representante,31/12/2025,concluído
+1230,39,6.0,E-commerce,2026-10-25,concluído
+1231,11,3.0,Loja online,16/01/2025,Concluído
+1232,136,1.0,Marketplace,28/03/2026, CONCLUIDO 
+1233,67,5.0,representante,2025-11-17,concluído
+1234,2,2.0,ecommerce,2026-11-24,Concluído
+1235,152,2.0,Marketplace,2025-09-24,concluido
+1236,155,4.0,E-commerce,25/01/2025,CANCELADO
+1237,124,7.0,Representante,11/02/2026,concluído
+1238,70,2.0,marketplace,2026-08-18,concluido
+1239,56,7.0,representante,14/02/2026,Concluído
+1240,334,3.0,E-commerce,2026-02-22,concluido
+1241,86,8.0,representante,21/07/2026,concluido
+1242,247,6.0,Loja online,01/09/2026,CANCELADO
+1243,343,5.0,representante,04/09/2026, CONCLUIDO 
+1244,402,5.0,representante,2025-06-17,concluído
+1245,300,8.0,E-commerce,06/11/2025, CONCLUIDO 
+1246,489,2.0,E-commerce,21/07/2025,Concluído
+1247,387,5.0,marketplace,2026-01-29, CONCLUIDO 
+1248,377,7.0,Loja online,2026-10-01,Concluído
+1249,117,6.0,ecommerce,2026-08-21,concluído
+1250,132,3.0,representante,28/09/2025,Concluído
+1251,95,7.0,ecommerce,2026-11-13,concluído
+1252,256,3.0,marketplace,2026-05-03,concluido
+1253,434,5.0,Marketplace,2026-07-02,Concluído
+1254,79,4.0,loja_fisica,2026-07-17,concluído
+1255,311,7.0,representante,2026-11-01,concluido
+1256,25,4.0,ecommerce,2026-05-24,Concluído
+1257,11,7.0,Loja física,30/03/2026, CONCLUIDO 
+1258,366,7.0,E-commerce,20/09/2025,concluido
+1259,25,6.0,Marketplace,2026-08-01,concluido
+1260,128,7.0,loja_fisica,02/12/2025,concluído
+1261,17,6.0,marketplace,19/03/2026,concluido
+1262,135,6.0,Representante,2026-07-31,concluido
+1263,429,1.0,marketplace,23/08/2026,concluido
+1264,83,4.0,Representante,17/02/2026, CONCLUIDO 
+1265,27,,Loja física,2026-02-17, CONCLUIDO 
+1266,153,7.0,E-commerce,25/03/2026,concluido
+1267,290,6.0,Representante,2026-07-07,Concluído
+1268,113,1.0,Loja online,2025-10-27,concluído
+1269,21,1.0,ecommerce,2026-01-15,concluído
+1270,76,8.0,Representante,2025-07-25,cancelado
+1271,69,,loja_fisica,2025-05-08,Concluído
+1272,335,8.0,marketplace,2026-01-30,devolvido
+1273,140,8.0,representante,14/12/2025,concluido
+1274,6,,E-commerce,2025-11-19,concluído
+1275,27,5.0,loja_fisica,22/07/2026,concluído
+1276,117,1.0,Representante,2025-03-20,concluido
+1277,30,5.0,marketplace,28/05/2025,Concluído
+1278,119,1.0,Loja online,28/04/2025,Concluído
+1279,28,5.0,marketplace,29/07/2025, CONCLUIDO 
+1280,45,,Representante,2026-02-16, CONCLUIDO 
+1281,20,7.0,representante,2025-11-11,Concluído
+1282,493,3.0,Representante,2026-04-21,Concluído
+1283,31,3.0,E-commerce,2025-03-27,concluido
+1284,120,3.0,Marketplace,2026-10-15,Concluído
+1285,57,7.0,Representante,2025-08-19,concluído
+1286,18,8.0,loja_fisica,2025-12-16,concluído
+1287,506,3.0,representante,15/12/2025,concluído
+1288,41,6.0,Representante,2026-10-14,Concluído
+1289,425,6.0,ecommerce,12/03/2025, CONCLUIDO 
+1290,503,3.0,loja_fisica,2026-02-13, CONCLUIDO 
+1291,165,4.0,representante,2026-08-10,concluído
+1292,6,3.0,Loja online,09/08/2026,Cancelado
+1293,466,4.0,Representante,27/06/2026,concluído
+1294,59,3.0,Loja online,2026-08-10,Devolvido
+1295,28,4.0,Loja física,2025-12-01,concluido
+1296,101,1.0,marketplace,2026-09-22, CONCLUIDO 
+1297,226,2.0,Loja online,2026-11-13,concluido
+1298,75,7.0,Loja física,2026-07-05,concluído
+1299,220,4.0,E-commerce,2025-03-13,concluído
+1300,124,2.0,Marketplace,2025-12-26,concluido
+1301,18,6.0,E-commerce,2025-05-30,Concluído
+1302,389,5.0,Loja online,2026-11-03,concluído
+1303,214,4.0,ecommerce,2026-05-18,concluido
+1304,135,5.0,loja_fisica,17/01/2026,concluído
+1305,132,6.0,marketplace,11/03/2026,concluido
+1306,9,2.0,E-commerce,01/04/2026,Concluído
+1307,122,5.0,Loja online,2025-12-09,Concluído
+1308,518,4.0,Representante,2025-08-01,concluido
+1309,20,5.0,representante,2025-03-01,concluído
+1310,345,7.0,ecommerce,2025-12-31,Concluído
+1311,17,4.0,representante,2026-11-05,concluído
+1312,64,4.0,loja_fisica,2026-02-04, CONCLUIDO 
+1313,455,3.0,marketplace,2026-10-31,Concluído
+1314,168,6.0,marketplace,2026-11-28, CONCLUIDO 
+1315,13,5.0,Loja online,2026-09-03,Devolvido
+1316,141,3.0,loja_fisica,2026-01-24, CONCLUIDO 
+1317,140,3.0,marketplace,2025-09-18,concluido
+1318,328,5.0,Representante,2026-10-23,Concluído
+1319,466,8.0,Marketplace,2026-02-21,concluído
+1320,405,1.0,representante,2025-04-19,concluido
+1321,374,2.0,representante,07/10/2026,Concluído
+1322,144,7.0,ecommerce,2026-06-15,Concluído
+1323,39,5.0,ecommerce,2025-08-31,concluído
+1324,201,7.0,E-commerce,2025-07-22,concluido
+1325,477,4.0,E-commerce,05/04/2025, CONCLUIDO 
+1326,28,5.0,representante,10/03/2025,concluido
+1327,3,5.0,ecommerce,22/06/2025,concluido
+1328,5,4.0,,12/05/2026,concluido
+1329,119,6.0,marketplace,2025-05-11, CONCLUIDO 
+1330,486,5.0,E-commerce,01/06/2026,concluído
+1331,205,7.0,Loja online,17/05/2025,Concluído
+1332,55,3.0,Representante,2026-09-08,Concluído
+1333,139,8.0,Representante,28/05/2025,concluído
+1334,36,8.0,representante,02/11/2026,concluido
+1335,137,1.0,Representante,2025-09-26,concluido
+1336,16,3.0,E-commerce,06/07/2026, CONCLUIDO 
+1337,11,2.0,Loja online,2025-02-27,cancelado
+1338,38,1.0,Representante,2026-04-08,Concluído
+1339,145,2.0,Representante,2025-02-17,concluído
+1340,56,8.0,Representante,17/07/2025,Concluído
+1341,33,3.0,Representante,2026-11-18,Concluído
+1342,413,4.0,Marketplace,19/05/2025,concluido
+1343,117,1.0,Representante,2026-09-19,Concluído
+1344,28,6.0,Loja física,27/05/2026, CONCLUIDO 
+1345,445,5.0,Representante,2026-10-28,concluido
+1346,74,6.0,ecommerce,2026-06-29, CONCLUIDO 
+1347,3,2.0,representante,2025-08-15,concluido
+1348,124,6.0,Loja online,31/01/2026,concluido
+1349,515,6.0,Loja online,03/09/2025,concluido
+1350,426,8.0,Loja física,02/08/2025,concluido
+1351,137,1.0,Loja online,2026-08-26,concluído
+1352,180,1.0,Loja online,2026-10-02,concluído
+1353,292,2.0,ecommerce,01/06/2026,Concluído
+1354,378,4.0,marketplace,2026-08-25, CONCLUIDO 
+1355,384,8.0,Loja online,2025-05-21, DEVOLVIDO
+1356,439,1.0,Loja física,2026-07-03,Concluído
+1357,225,1.0,Representante,01/09/2025,concluído
+1358,515,2.0,Loja online,07/10/2026,concluído
+1359,123,8.0,Marketplace,2026-08-05,Concluído
+1360,19,4.0,,2026-02-19,Concluído
+1361,426,8.0,Representante,2025-01-02, CONCLUIDO 
+1362,514,8.0,representante,2026-09-14,concluido
+1363,148,1.0,representante,2025-12-28,concluido
+1364,347,2.0,ecommerce,16/09/2026,concluido
+1365,402,4.0,Representante,2026-06-19,Concluído
+1366,130,4.0,Loja online,2025-09-29,concluído
+1367,1,1.0,representante,2025-01-06, CONCLUIDO 
+1368,16,5.0,ecommerce,2026-01-12,Concluído
+1369,225,4.0,Representante,2026-06-25, CONCLUIDO 
+1370,89,7.0,Loja física,28/12/2025,concluído
+1371,76,7.0,ecommerce,2025-06-11,Concluído
+1372,489,6.0,ecommerce,23/01/2025, CONCLUIDO 
+1373,9,5.0,loja_fisica,2025-06-10,concluido
+1374,78,8.0,representante,2025-01-01,Cancelado
+1375,517,2.0,marketplace,10/10/2025,concluído
+1376,479,8.0,Marketplace,12/11/2025, CONCLUIDO 
+1377,111,8.0,marketplace,29/08/2025,cancelado
+1378,65,6.0,representante,30/11/2026,concluido
+1379,69,8.0,representante,2025-05-13,concluído
+1380,348,3.0,representante,2026-06-15,concluido
+1381,342,1.0,marketplace,2026-03-07, CONCLUIDO 
+1382,56,6.0,ecommerce,2026-07-31,concluido
+1383,46,5.0,marketplace,2025-11-16,Concluído
+1384,51,7.0,ecommerce,2026-05-27,Concluído
+1385,492,4.0,representante,31/08/2025, CONCLUIDO 
+1386,491,3.0,ecommerce,2025-03-09, CONCLUIDO 
+1387,426,4.0,ecommerce,21/04/2026,concluído
+1388,409,4.0,Loja online,2026-09-03,Concluído
+1389,116,8.0,E-commerce,05/11/2025, CONCLUIDO 
+1390,444,4.0,representante,2026-07-04,concluído
+1391,445,5.0,Loja online,2025-10-10,concluido
+1392,118,4.0,Loja online,2026-06-05,Concluído
+1393,25,2.0,E-commerce,2026-04-21, CONCLUIDO 
+1394,115,3.0,E-commerce,01/03/2026,concluído
+1395,103,1.0,Loja online,29/07/2026,concluído
+1396,368,5.0,representante,2026-09-10,Concluído
+1397,1,8.0,Loja online,2025-10-21, CONCLUIDO 
+1398,195,,ecommerce,2025-07-24, CONCLUIDO 
+1399,225,6.0,representante,04/05/2026, CONCLUIDO 
+1400,35,1.0,ecommerce,2026-05-23,concluído
+1401,153,3.0,representante,2025-11-19,Concluído
+1402,501,4.0,E-commerce,27/06/2025,concluido
+1403,161,2.0,,20/09/2025, CONCLUIDO 
+1404,17,1.0,marketplace,02/09/2026,concluido
+1405,13,6.0,Representante,2025-06-23,concluído
+1406,62,3.0,,2025-02-03,concluído
+1407,61,5.0,Marketplace,2025-06-30,concluido
+1408,460,7.0,Representante,2025-01-31,concluído
+1409,182,7.0,E-commerce,2026-08-24,concluído
+1410,122,6.0,ecommerce,2026-11-17,Concluído
+1411,392,1.0,representante,20/09/2025, CONCLUIDO 
+1412,147,3.0,Loja física,2026-01-23, CONCLUIDO 
+1413,197,6.0,Loja online,2026-05-09,CANCELADO
+1414,30,8.0,marketplace,2026-02-18,concluído
+1415,346,7.0,Marketplace,28/06/2026,Concluído
+1416,30,2.0,E-commerce,29/09/2026,concluído
+1417,72,7.0,ecommerce,07/12/2025,Concluído
+1418,220,3.0,representante,2026-05-25,concluído
+1419,132,2.0,Loja online,2026-10-28,concluído
+1420,248,2.0,E-commerce,2026-09-18,Concluído
+1421,321,1.0,Representante,21/06/2026,concluido
+1422,215,7.0,Loja física,24/09/2026, CONCLUIDO 
+1423,94,3.0,Loja física,2025-08-18,concluído
+1424,17,1.0,marketplace,2026-03-02,concluido
+1425,86,4.0,Loja online,11/01/2026, CONCLUIDO 
+1426,23,2.0,Loja online,2026-10-02,concluído
+1427,1,3.0,ecommerce,2026-09-24, CONCLUIDO 
+1428,10,5.0,ecommerce,2025-08-30,cancelado
+1429,15,6.0,ecommerce,2026-02-21,concluido
+1430,8,4.0,representante,2025-12-21,concluído
+1431,343,6.0,Loja online,2026-04-07,concluido
+1432,115,5.0,ecommerce,2025-04-19,concluido
+1433,43,6.0,Representante,2025-05-27,Concluído
+1434,22,4.0,E-commerce,2026-01-11,cancelado
+1435,81,8.0,representante,2025-06-14,Concluído
+1436,16,4.0,loja_fisica,2026-06-26,concluido
+1437,86,4.0,marketplace,11/04/2026,concluído
+1438,284,1.0,Loja física,07/05/2025,Cancelado
+1439,5,5.0,loja_fisica,28/11/2025,concluído
+1440,316,5.0,Loja física,2025-08-02,concluido
+1441,298,8.0,Loja física,2025-01-29, CONCLUIDO 
+1442,131,3.0,Loja física,09/11/2026,Concluído
+1443,508,7.0,ecommerce,06/08/2025, CONCLUIDO 
+1444,81,6.0,Loja online,2026-11-25,CANCELADO
+1445,22,4.0,Representante,2026-07-04, CONCLUIDO 
+1446,125,4.0,loja_fisica,2026-11-04,concluído
+1447,17,6.0,representante,11/03/2026,devolvido
+1448,3,7.0,,19/12/2025,Concluído
+1449,123,3.0,Loja online,2026-11-13,concluido
+1450,424,3.0,Representante,21/11/2025,Concluído
+1451,115,5.0,loja_fisica,2026-07-19,Concluído
+1452,49,4.0,loja_fisica,2026-10-29,CANCELADO
+1453,139,5.0,Representante,2025-07-19,concluído
+1454,184,5.0,E-commerce,22/09/2025,concluído
+1455,376,2.0,marketplace,2025-11-19,concluido
+1456,12,3.0,representante,2026-02-02,Concluído
+1457,14,7.0,ecommerce,10/07/2026,Concluído
+1458,266,3.0,Representante,2025-12-11,CANCELADO
+1459,339,8.0,Representante,2026-03-27,concluido
+1460,14,5.0,marketplace,12/07/2026, CONCLUIDO 
+1461,241,6.0,marketplace,2026-11-16, CONCLUIDO 
+1462,322,,loja_fisica,27/10/2026,cancelado
+1463,81,4.0,Loja online,2026-10-27,concluido
+1464,429,3.0,Representante,22/11/2026,concluido
+1465,266,1.0,ecommerce,2026-02-28, CONCLUIDO 
+1466,58,1.0,ecommerce,2025-09-23, DEVOLVIDO
+1467,161,7.0,Loja física,2025-02-18,concluído
+1468,409,4.0,representante,2025-11-16,concluído
+1469,25,5.0,representante,2025-11-04, CONCLUIDO 
+1470,520,7.0,Representante,2025-01-25, CONCLUIDO 
+1471,69,7.0,Representante,2026-09-10,Concluído
+1472,1,1.0,,18/08/2026,Cancelado
+1473,378,1.0,Loja online,17/08/2026,Concluído
+1474,420,6.0,E-commerce,27/09/2026,concluido
+1475,206,3.0,Representante,09/04/2026,concluído
+1476,18,1.0,Representante,2026-07-17,Concluído
+1477,231,7.0,marketplace,2026-08-29,concluido
+1478,470,6.0,Marketplace,2025-03-05,concluido
+1479,56,7.0,representante,18/03/2025,Concluído
+1480,26,3.0,representante,10/08/2026, CONCLUIDO 
+1481,58,5.0,representante,2025-11-18,Concluído
+1482,14,4.0,representante,2026-02-05, CONCLUIDO 
+1483,69,1.0,Loja online,2025-05-21,Cancelado
+1484,24,2.0,Loja online,2026-07-01,concluido
+1485,80,7.0,representante,2026-02-05,concluído
+1486,220,8.0,representante,2026-06-05,Concluído
+1487,132,1.0,Loja física,29/08/2026,concluído
+1488,171,1.0,E-commerce,2025-01-01,Concluído
+1489,27,8.0,Representante,2026-03-21,concluido
+1490,86,8.0,,01/01/2025, CONCLUIDO 
+1491,48,4.0,marketplace,2025-11-22,Concluído
+1492,164,2.0,marketplace,2025-10-31, CONCLUIDO 
+1493,403,5.0,Marketplace,2025-03-11,CANCELADO
+1494,480,1.0,representante,2026-06-14,concluído
+1495,148,5.0,Loja online,2026-03-19,Concluído
+1496,248,6.0,E-commerce,2025-07-27, CONCLUIDO 
+1497,138,6.0,Loja online,18/12/2025,concluido
+1498,363,7.0,Loja física,19/10/2026, CONCLUIDO 
+1499,70,2.0,Marketplace,2025-10-14,concluído
+1500,506,6.0,marketplace,17/02/2025, CONCLUIDO 
+1501,96,8.0,marketplace,2026-06-27,concluído
+1502,21,6.0,representante,18/11/2026,concluído
+1503,242,5.0,Loja online,2026-07-05,concluído
+1504,129,2.0,Representante,2026-07-08,concluído
+1505,31,6.0,Loja online,2025-12-12,concluído
+1506,110,6.0,loja_fisica,24/11/2026,Concluído
+1507,110,4.0,E-commerce,2026-10-26,concluido
+1508,145,5.0,Representante,2025-12-26, CONCLUIDO 
+1509,37,1.0,Loja online,15/09/2025,concluido
+1510,26,3.0,representante,06/07/2026,concluído
+1511,225,4.0,Loja física,2025-06-17,concluído
+1512,151,6.0,Loja física,06/02/2026,concluido
+1513,242,2.0,Loja online,2026-07-09,concluido
+1514,265,7.0,loja_fisica,2025-09-09,concluído
+1515,19,7.0,Loja online,2025-01-01,concluído
+1516,315,6.0,ecommerce,23/03/2025,Concluído
+1517,11,3.0,Loja online,2025-07-06, CONCLUIDO 
+1518,124,8.0,Marketplace,2026-03-28,Concluído
+1519,53,2.0,E-commerce,02/07/2025,Cancelado
+1520,30,7.0,ecommerce,15/03/2025,Concluído
+1521,436,4.0,Loja online,2025-08-30,Concluído
+1522,27,8.0,marketplace,2026-09-26,Concluído
+1523,3,7.0,Loja online,2026-03-14,Concluído
+1524,68,3.0,Loja online,2025-12-06,Concluído
+1525,27,5.0,ecommerce,2025-11-08, CONCLUIDO 
+1526,262,6.0,Loja física,2026-11-01,concluído
+1527,426,7.0,Loja online,2026-03-17, CONCLUIDO 
+1528,132,1.0,ecommerce,2025-11-26, CONCLUIDO 
+1529,351,4.0,marketplace,20/01/2025, CONCLUIDO 
+1530,112,2.0,marketplace,2025-04-05,concluído
+1531,347,5.0,Loja online,11/04/2025,concluído
+1532,140,5.0,Representante,2026-10-15,concluido
+1533,190,7.0,loja_fisica,2026-11-30,concluído
+1534,303,3.0,Loja física,03/04/2026,Concluído
+1535,33,2.0,representante,26/04/2026,Concluído
+1536,316,2.0,representante,28/02/2026,concluído
+1537,161,8.0,E-commerce,12/02/2026,concluido
+1538,60,8.0,Loja online,2026-02-18,Concluído
+1539,166,2.0,Loja física,2026-09-19,Concluído
+1540,422,2.0,Loja online,2026-09-29,concluido
+1541,57,7.0,Loja física,19/05/2025, CONCLUIDO 
+1542,223,3.0,ecommerce,2025-07-19,Concluído
+1543,32,6.0,representante,2025-09-02,Cancelado
+1544,15,1.0,representante,2025-06-14,concluido
+1545,19,4.0,Representante,2025-10-25,concluído
+1546,256,8.0,loja_fisica,08/11/2026, CONCLUIDO 
+1547,4,6.0,Representante,2026-11-03,cancelado
+1548,91,2.0,representante,22/02/2025,Concluído
+1549,303,8.0,Representante,27/11/2026,cancelado
+1550,94,4.0,E-commerce,27/05/2025,concluído
+1551,13,5.0,Loja física,2025-01-09,concluído
+1552,34,3.0,ecommerce,2026-11-16,Concluído
+1553,384,5.0,Representante,21/03/2026,Concluído
+1554,482,1.0,E-commerce,2025-10-25,Concluído
+1555,499,2.0,representante,2026-07-07,Concluído
+1556,258,8.0,Representante,2026-07-07,Concluído
+1557,442,1.0,Loja física,2026-07-07,concluído
+1558,345,4.0,representante,2025-09-25,Concluído
+1559,431,4.0,representante,2026-10-11,concluido
+1560,375,3.0,marketplace,2025-05-13,concluido
+1561,506,7.0,Marketplace,2026-05-28,Concluído
+1562,470,3.0,Loja física,2026-05-09,concluído
+1563,49,1.0,Loja online,04/07/2026,Devolvido
+1564,23,4.0,ecommerce,2025-05-27,Cancelado
+1565,59,7.0,Representante,20/12/2025,concluido
+1566,357,8.0,Loja física,14/06/2026,concluido
+1567,20,3.0,ecommerce,2026-04-09, CONCLUIDO 
+1568,21,6.0,representante,2025-05-03,concluído
+1569,504,2.0,ecommerce,2026-09-07,concluido
+1570,114,7.0,ecommerce,2025-07-26,concluído
+1571,53,2.0,loja_fisica,2025-12-24,devolvido
+1572,39,6.0,Marketplace,2025-12-06,concluido
+1573,20,7.0,Representante,2025-01-02,concluido
+1574,38,2.0,,2026-03-31, CONCLUIDO 
+1575,87,2.0,E-commerce,2025-10-31,CANCELADO
+1576,88,7.0,Representante,05/06/2025, CONCLUIDO 
+1577,445,2.0,marketplace,2026-08-12,Concluído
+1578,12,3.0,Loja física,2025-02-09,Concluído
+1579,1,3.0,Representante,2025-12-09,Concluído
+1580,238,6.0,Loja online,21/10/2026,concluído
+1581,242,5.0,E-commerce,07/11/2025,Concluído
+1582,168,3.0,Loja física,2025-04-08,concluido
+1583,25,2.0,Representante,16/04/2025,Concluído
+1584,384,5.0,E-commerce,17/09/2026,CANCELADO
+1585,509,,Loja online,17/10/2025,concluido
+1586,143,4.0,ecommerce,2025-05-28, CONCLUIDO 
+1587,126,1.0,representante,27/12/2025,concluido
+1588,16,3.0,E-commerce,2025-05-18,concluído
+1589,17,,ecommerce,08/03/2026, CONCLUIDO 
+1590,333,,E-commerce,07/07/2026,concluído
+1591,386,7.0,Marketplace,2026-02-05, CONCLUIDO 
+1592,53,7.0,marketplace,2026-09-13, CONCLUIDO 
+1593,360,8.0,representante,2026-01-20,concluido
+1594,490,6.0,representante,29/10/2025,concluido
+1595,291,5.0,Loja online,2026-03-29,concluído
+1596,319,1.0,E-commerce,2026-04-14,concluido
+1597,10,2.0,marketplace,2026-05-15, CONCLUIDO 
+1598,262,8.0,Loja online,22/02/2025,concluído
+1599,500,3.0,loja_fisica,07/10/2026, CONCLUIDO 
+1600,275,6.0,E-commerce,2026-05-21,concluido
+1601,518,7.0,Loja online,2025-06-06, CONCLUIDO 
+1602,128,1.0,Representante,12/10/2025,concluído
+1603,24,7.0,representante,2026-05-11,concluído
+1604,291,4.0,Representante,2026-07-17, CONCLUIDO 
+1605,21,4.0,representante,2026-05-03, CONCLUIDO 
+1606,16,2.0,Representante,2026-09-17,Concluído
+1607,89,3.0,Representante,2026-02-15,concluido
+1608,173,1.0,ecommerce,2026-08-26,Concluído
+1609,218,1.0,Marketplace,2026-05-24,concluido
+1610,220,3.0,ecommerce,2025-06-12,concluído
+1611,61,4.0,representante,2026-11-27,cancelado
+1612,26,4.0,Marketplace,2025-11-07,concluído
+1613,24,1.0,Loja online,2025-09-29,Concluído
+1614,49,6.0,representante,18/04/2026,Concluído
+1615,500,8.0,ecommerce,27/06/2025, CONCLUIDO 
+1616,384,2.0,E-commerce,08/11/2026,concluido
+1617,518,3.0,Representante,31/07/2026,Concluído
+1618,13,5.0,Loja online,03/09/2026,cancelado
+1619,139,4.0,,2026-01-08, CONCLUIDO 
+1620,362,,Marketplace,2026-07-25,concluído
+1621,143,4.0,representante,21/05/2026, CONCLUIDO 
+1622,19,2.0,Loja física,01/09/2025, CONCLUIDO 
+1623,27,6.0,marketplace,2025-06-07, CONCLUIDO 
+1624,46,2.0,Loja online,2025-01-14, CONCLUIDO 
+1625,95,8.0,representante,31/08/2026,concluido
+1626,350,6.0,Loja online,30/11/2026,Concluído
+1627,89,3.0,representante,2025-04-21,concluido
+1628,16,5.0,Marketplace,2026-09-08, CONCLUIDO 
+1629,18,3.0,representante,21/06/2025,Concluído
+1630,5,3.0,Loja física,07/10/2025,concluido
+1631,296,7.0,Loja online,29/11/2026,concluido
+1632,121,1.0,ecommerce,2026-09-04,concluído
+1633,14,8.0,representante,2026-03-29,concluido
+1634,407,8.0,loja_fisica,28/08/2025,concluído
+1635,16,7.0,Representante,2026-06-06, CONCLUIDO 
+1636,273,8.0,Loja física,03/09/2025,concluido
+1637,404,4.0,marketplace,2026-03-10,Concluído
+1638,11,8.0,ecommerce,26/01/2025,Concluído
+1639,62,1.0,representante,14/10/2025, CONCLUIDO 
+1640,356,4.0,Representante,2026-07-23,concluido
+1641,7,1.0,Loja online,13/04/2026, CONCLUIDO 
+1642,260,,Loja online,2025-06-28,concluído
+1643,268,8.0,Representante,18/04/2026,CANCELADO
+1644,84,2.0,Loja física,2025-04-08,concluído
+1645,282,2.0,Representante,2025-06-06,Concluído
+1646,211,8.0,Loja física,05/07/2026, CONCLUIDO 
+1647,13,4.0,representante,08/10/2025,Concluído
+1648,139,6.0,representante,2025-05-14,concluido
+1649,111,3.0,marketplace,2026-05-03,Devolvido
+1650,55,6.0,E-commerce,01/03/2026,concluido
+1651,493,4.0,Loja online,10/08/2026,Concluído
+1652,512,4.0,Loja física,18/06/2026,concluído
+1653,168,4.0,representante,27/10/2026,concluido
+1654,26,2.0,loja_fisica,11/10/2026,Concluído
+1655,66,3.0,Representante,2025-08-15,concluído
+1656,460,8.0,Representante,2025-05-28,Concluído
+1657,294,5.0,Marketplace,29/03/2026, CONCLUIDO 
+1658,142,4.0,Loja online,2026-08-21,Concluído
+1659,281,5.0,ecommerce,24/08/2025,concluído
+1660,149,8.0,representante,2025-11-04,concluido
+1661,2,8.0,loja_fisica,2026-06-29, CONCLUIDO 
+1662,24,3.0,ecommerce,2026-10-04,concluido
+1663,208,7.0,Representante,2026-06-27,concluído
+1664,130,1.0,Loja física,10/11/2026,concluido
+1665,22,6.0,Marketplace,19/05/2025,concluído
+1666,1,4.0,E-commerce,21/01/2025,Concluído
+1667,230,7.0,ecommerce,2025-11-20,concluido
+1668,109,8.0,Loja online,2025-08-26,Devolvido
+1669,97,8.0,representante,01/02/2026,CANCELADO
+1670,74,2.0,Marketplace,2026-09-28,concluído
+1671,18,1.0,ecommerce,17/09/2025,Concluído
+1672,405,1.0,representante,2026-11-15,Concluído
+1673,36,1.0,Representante,2026-03-09,Concluído
+1674,17,3.0,Representante,2025-09-21,Concluído
+1675,132,8.0,marketplace,2025-04-27, CONCLUIDO 
+1676,134,1.0,ecommerce,28/06/2026, CONCLUIDO 
+1677,503,2.0,Loja online,06/04/2025, DEVOLVIDO
+1678,218,4.0,representante,09/07/2026, CONCLUIDO 
+1679,505,5.0,E-commerce,21/07/2026,concluido
+1680,488,4.0,loja_fisica,15/10/2026,concluido
+1681,458,3.0,E-commerce,2025-10-01,concluído
+1682,331,1.0,Loja online,10/05/2025,concluído
+1683,360,7.0,Loja física,16/11/2025, CONCLUIDO 
+1684,18,5.0,Marketplace,2026-04-29,concluido
+1685,49,3.0,representante,2025-10-14,concluído
+1686,426,7.0,ecommerce,2026-01-22,concluido
+1687,125,8.0,representante,2025-06-29,concluído
+1688,129,7.0,representante,2026-10-24,Concluído
+1689,213,3.0,Representante,21/04/2025,concluido
+1690,386,1.0,Representante,09/07/2026,concluído
+1691,6,7.0,ecommerce,01/03/2026,concluido
+1692,34,2.0,Loja online,17/08/2026, CONCLUIDO 
+1693,217,1.0,E-commerce,31/10/2026,concluido
+1694,167,8.0,ecommerce,2025-07-18, CONCLUIDO 
+1695,358,5.0,representante,2026-08-07,concluído
+1696,495,1.0,Loja física,2025-06-18,CANCELADO
+1697,385,7.0,representante,2026-04-07,Concluído
+1698,58,3.0,marketplace,13/11/2026,Concluído
+1699,6,5.0,loja_fisica,2025-12-29,concluído
+1700,111,6.0,ecommerce,28/04/2026,concluido
+1701,331,2.0,marketplace,2026-08-14,concluído
+1702,81,2.0,Marketplace,20/08/2025,concluido
+1703,106,5.0,marketplace,24/08/2026,concluído
+1704,206,7.0,ecommerce,2025-07-26,concluido
+1705,65,2.0,Loja física,2026-02-19,Concluído
+1706,126,6.0,Loja online,12/03/2025,concluido
+1707,73,7.0,E-commerce,27/01/2026,concluído
+1708,439,1.0,marketplace,13/10/2026,concluído
+1709,202,7.0,Loja online,2026-08-22, CONCLUIDO 
+1710,127,8.0,Loja online,02/05/2025,Concluído
+1711,263,4.0,Loja online,2025-10-30,devolvido
+1712,9,8.0,Representante,09/01/2025,concluido
+1713,6,2.0,representante,2025-04-04,concluído
+1714,415,2.0,marketplace,05/08/2025,CANCELADO
+1715,12,4.0,Marketplace,02/06/2026,concluído
+1716,13,5.0,Loja online,2025-02-22,concluído
+1717,60,1.0,ecommerce,27/09/2026,concluído
+1718,81,8.0,ecommerce,12/11/2025,concluído
+1719,399,2.0,Loja física,2026-06-03, CONCLUIDO 
+1720,280,8.0,Loja online,2025-02-05,Concluído
+1721,57,1.0,E-commerce,2025-04-09,concluido
+1722,325,3.0,Loja física,28/05/2026,Cancelado
+1723,202,2.0,marketplace,28/05/2026,concluido
+1724,1,2.0,Representante,2025-09-07,concluído
+1725,359,3.0,ecommerce,16/03/2026,concluído
+1726,46,3.0,,2025-03-25,concluído
+1727,13,2.0,Representante,10/02/2026,concluido
+1728,122,5.0,Marketplace,2026-10-26, CONCLUIDO 
+1729,299,4.0,ecommerce,2026-04-03,concluído
+1730,419,7.0,loja_fisica,2025-03-27, CONCLUIDO 
+1731,66,1.0,ecommerce,2025-11-18,concluído
+1732,367,2.0,loja_fisica,2025-01-03, CONCLUIDO 
+1733,278,4.0,marketplace,14/08/2026,concluído
+1734,403,1.0,Representante,29/11/2026, CONCLUIDO 
+1735,46,4.0,Loja online,31/01/2025,Concluído
+1736,41,1.0,Loja física,2025-11-06,concluído
+1737,455,6.0,representante,15/11/2026, CONCLUIDO 
+1738,115,6.0,E-commerce,2025-01-17,Concluído
+1739,23,1.0,loja_fisica,2025-10-24, CONCLUIDO 
+1740,69,4.0,marketplace,26/11/2026, CONCLUIDO 
+1741,20,8.0,E-commerce,2025-09-30, CONCLUIDO 
+1742,56,8.0,Representante,2026-09-12,concluido
+1743,337,2.0,ecommerce,2026-09-26,Cancelado
+1744,80,3.0,representante,2025-10-31,Concluído
+1745,241,6.0,Loja online,19/05/2025, CONCLUIDO 
+1746,146,7.0,Representante,06/07/2026,concluído
+1747,425,3.0,representante,2026-10-26, CONCLUIDO 
+1748,15,5.0,ecommerce,2026-09-28,concluido
+1749,80,1.0,representante,2026-10-10,concluido
+1750,376,2.0,Loja online,23/07/2026, CONCLUIDO 
+1751,223,4.0,Loja física,15/12/2025,Concluído
+1752,128,4.0,Loja online,04/11/2026,concluído
+1753,170,2.0,representante,2025-06-30,Concluído
+1754,112,3.0,Loja online,25/07/2025,concluido
+1755,17,8.0,representante,2025-07-11,concluído
+1756,71,5.0,representante,20/11/2026,concluído
+1757,127,6.0,representante,22/04/2026,Concluído
+1758,519,7.0,ecommerce,27/03/2025,concluído
+1759,251,4.0,Representante,13/12/2025, CONCLUIDO 
+1760,140,6.0,Loja online,07/03/2026,concluido
+1761,187,5.0,marketplace,09/01/2026,concluído
+1762,133,4.0,Representante,2025-04-10,Cancelado
+1763,250,8.0,Representante,2026-03-29,Cancelado
+1764,5,1.0,representante,2026-05-24, CONCLUIDO 
+1765,39,1.0,Loja física,2026-10-22,concluído
+1766,27,3.0,E-commerce,15/11/2025,concluído
+1767,21,1.0,Loja online,21/11/2026,Cancelado
+1768,339,6.0,ecommerce,2025-10-23,Concluído
+1769,29,3.0,Marketplace,2026-08-29,Concluído
+1770,467,1.0,loja_fisica,05/09/2025, CONCLUIDO 
+1771,270,5.0,representante,11/10/2025,concluído
+1772,294,1.0,representante,2026-11-04,devolvido
+1773,494,2.0,marketplace,29/03/2025,concluído
+1774,208,6.0,Loja online,06/09/2025,Concluído
+1775,512,4.0,Marketplace,19/11/2025,concluido
+1776,58,4.0,marketplace,2025-02-06, CONCLUIDO 
+1777,13,2.0,E-commerce,01/11/2025,Cancelado
+1778,496,7.0,loja_fisica,16/06/2026,concluido
+1779,291,3.0,ecommerce,17/04/2026,Concluído
+1780,14,8.0,Loja online,2026-09-05,concluído
+1781,128,3.0,Representante,07/04/2026,concluido
+1782,196,3.0,ecommerce,2025-09-13,Concluído
+1783,155,6.0,representante,2025-04-01,Concluído
+1784,449,3.0,Representante,2025-12-05,Concluído
+1785,7,5.0,Loja física,2025-11-29,concluido
+1786,1,7.0,Loja física,2025-09-03,Concluído
+1787,2,4.0,Marketplace,2025-10-30,concluido
+1788,264,4.0,ecommerce,01/06/2026,Concluído
+1789,403,6.0,ecommerce,2026-08-16,concluido
+1790,66,1.0,Loja online,2026-10-17,Concluído
+1791,206,3.0,Loja online,08/11/2026,concluído
+1792,412,4.0,,11/10/2025,Concluído
+1793,116,1.0,E-commerce,2025-05-04,concluído
+1794,79,7.0,Representante,2025-05-23, CONCLUIDO 
+1795,24,8.0,ecommerce,2026-04-24,Concluído
+1796,54,2.0,E-commerce,27/02/2026,concluído
+1797,263,4.0,Representante,18/08/2026,concluído
+1798,95,4.0,representante,2026-02-01,Concluído
+1799,255,1.0,representante,01/06/2026, CONCLUIDO 
+1800,472,5.0,representante,05/05/2026,concluído
+1,23,8.0,representante,28/07/2025,concluído
+2,382,3.0,E-commerce,2026-07-26,Concluído
+3,380,,Representante,02/03/2025,concluido
+4,516,5.0,marketplace,08/03/2026,concluído
+5,232,2.0,Marketplace,2025-11-05,concluido
+6,279,2.0,ecommerce,2025-12-09,concluido
+7,336,5.0,Loja online,2026-01-16,concluído
+8,198,6.0,Representante,07/09/2025,concluído
+9,202,1.0,Loja online,2026-08-22,concluido
+10,410,4.0,representante,17/11/2025,concluido
+999001,1,1.0,ecommerce,31/02/2026,concluido
+999002,888888,1.0,ecommerce,2026-03-10,concluido
+999003,2,2.0,marketplace,2026-04-11,em analise
